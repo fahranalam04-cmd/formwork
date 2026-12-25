@@ -12,6 +12,15 @@ import { fitPage } from './ui/page-size';
 
 /** Milliseconds the black screen waits for the graphics driver before it opens anyway. */
 const PATIENCE = 1500;
+/** Milliseconds the work waits for the name of the page to be seen. A tab in the background never shows it. */
+const NAME_FIRST = 600;
+
+/** Settles once the browser says that the first words are really on the screen. */
+const nameIsSeen = (): Promise<unknown> =>
+  Promise.race([
+    new Promise(seen => new PerformanceObserver(seen).observe({ type: 'paint', buffered: true })),
+    wait(NAME_FIRST),
+  ]);
 
 /** `showProgress` lights up the name of the page from left to right, 0 to 1. */
 export async function start(
@@ -21,6 +30,7 @@ export async function start(
 ): Promise<App> {
   const arriving = Promise.all([loadFigureFiles(), fetchGrips()]);
   arriving.catch(() => null); // it is reported below, unless the graphics have failed before it
+  await nameIsSeen(); // because building the studio takes a while
   const studio = new Studio(find<HTMLCanvasElement>(root, 'canvas'));
   const [files, grips] = await arriving;
   const app = new App({ root, content, studio, figure: new Figure(studio, files), grips });
