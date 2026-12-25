@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-figure="medium">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Formwork</title>
+<meta name="description" content="A 3D figure you can take apart by eye: point at a muscle, see the lifts that train it and the sports that use it, and watch him do them."><meta name="theme-color" content="#050607">
+<meta property="og:type" content="website"><meta property="og:title" content="Formwork"><meta property="og:description" content="Point at a muscle, see the lifts that train it and the sports that use it, and watch him do them."><meta property="og:image" content="share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill%3D%22%23050607%22%20d%3D%22M0%200h32v32H0z%22%2F%3E%3Cpath%20fill%3D%22%23f1f2f3%22%20d%3D%22M5%208l11-3v11L7%2020z%22%2F%3E%3Cpath%20fill%3D%22%239aa0a8%22%20d%3D%22M27%208L16%205v11l9%204z%22%2F%3E%3Cpath%20fill%3D%22%235b616a%22%20d%3D%22M7%2020l9-4%209%204-9%208z%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"/prototypes/storyboard/render/node_modules/three/build/three.module.js","three/addons/":"/prototypes/storyboard/render/node_modules/three/examples/jsm/"}}</script>
+<body>
+<section class="stage" id="live">
+  <canvas aria-label="A human figure showing every muscle. Use the list of muscles to explore it with a keyboard."></canvas>
+  <div class="shade"></div>
+  <svg class="lead" aria-hidden="true"><path pathLength="1"/><circle/></svg>
+  <div class="mark">Formwork</div>
+  <div class="top"><button class="sound" aria-pressed="false"><svg viewBox="0 0 16 14" aria-hidden="true"><path d="M1.5 5v4M5.8 2.5v9M10.2 4.5v5M14.5 1v12"/></svg><span>Sound off</span></button><button class="about" aria-haspopup="dialog">About</button></div>
+  <div class="enter"><p>Every muscle, and how to train it.</p><div><button class="go" data-loud="1">Enter with sound</button><button class="hush">Enter without sound</button></div></div>
+  <button class="skip">Skip</button>
+  <div class="hello"><h1 tabindex="-1"><span><i>See what</i></span> <span><i>you train.</i></span></h1><p><span class="mouse">Point at any part of him to move in on it. Press a muscle for the lifts that train it, or a sport to watch him play it.</span><span class="finger">Tap any part of him to move in. Tap a muscle again for its sports and lifts.</span></p></div>
+  <div class="pick"><button class="shutlist">Close</button><p class="tabs" role="group" aria-label="What to list"><span>Or choose by name</span><button data-tab="muscles" aria-pressed="true">Muscles</button><button data-tab="sports" aria-pressed="false">Sports</button></p><nav class="index" aria-label="Muscles"></nav><nav class="plays" aria-label="Sports"></nav></div>
+  <div class="side">
+    <div class="tag" aria-live="polite"><h2 class="name" tabindex="-1"></h2><p class="does"></p></div>
+    <div class="more"><div><h2>Sports that use it</h2><ul class="sports"></ul></div><div><h2>Lifts that train it</h2><ul class="moves"></ul></div></div>
+    <div class="step"><button class="prev">Previous</button><button class="next">Next</button><span class="count"></span><button class="back">Back<span class="wide"> to the body</span></button></div>
+    <div class="lift" aria-live="polite"><h2 class="name"></h2><p class="does"></p><ol></ol><div class="pace" role="group" aria-label="The movement"><span style="flex:1.25">Pull</span><span style="flex:.4">Hold</span><span style="flex:2.1">Return</span><em></em></div><p class="stall" role="status"></p><div class="row"><button class="unlift">Back</button><button class="hold" aria-pressed="false">Pause</button><button class="slow" aria-pressed="false">Half speed</button></div></div>
+  </div>
+  <div class="foot"><button class="watch" aria-haspopup="true" aria-expanded="false">Watch him play</button><button class="turn">Turn around</button><span>or drag to spin him</span></div>
+  <div class="wait"><p class="word" aria-hidden="true"><b>Form</b><b>work</b></p><p class="busy" role="status">Loading the figure</p></div>
+</section>
+<dialog class="credits" aria-labelledby="credits-title">
+  <div class="sheet">
+    <header><h2 id="credits-title">About him</h2><button class="shut">Close</button></header>
+    <div class="columns">
+      <div>
+        <h3>What is real</h3>
+        <p>The thirteen sports were recorded from real people and fitted to this figure. The lifts were not: each one was posed to match the steps written beside it and then measured. No coach has checked them.</p>
+        <p>Two moments are put together, because no free recording of them could be found. The football tackle joins a runner with a person falling. The volleyball spike joins a real run-up and jump with the arm swing of a tennis smash.</p>
+        <p>The swimmer&rsquo;s arms were recorded on dry land. His kick, his breathing and the depth of his pull were added from published measurements. The climb was recorded on playground equipment.</p>
+        <p>The places, the machines, the weights and everything he holds were built for this page.</p>
+      </div>
+      <div>
+        <h3>Credits</h3>
+        <dl>
+          <dt>Muscles</dt><dd><a href="https://sketchfab.com/3d-models/ecorche-practice-downloadable-37bac276e9a04014aabd96eb7e95e79a">Ecorch&eacute; practice</a> by martinjario, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Resized, split into single muscles, cut into plates and made to move.</dd>
+          <dt>Head, hands, feet</dt><dd>Human Base Meshes, Blender Studio, CC0.</dd>
+          <dt>Badminton</dt><dd><a href="https://doi.org/10.6084/m9.figshare.c.6725706.v1">MultiSenseBadminton</a>, CC0.</dd>
+          <dt>Tennis, spike arm</dt><dd><a href="https://github.com/jdpulgarin/Tennis-MoCap">Tennis-MoCap</a> by Pulgarin-Giraldo and others, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Fitted to this figure and shared under the same licence.</dd>
+          <dt>Side kick</dt><dd><a href="https://accad.osu.edu/research/motion-lab/mocap-system-and-data">ACCAD Motion Lab</a>, Ohio State, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Fitted to this figure.</dd>
+          <dt>Other sports</dt><dd><a href="http://mocap.cs.cmu.edu/">mocap.cs.cmu.edu</a>, a database created with funding from NSF EIA-0196217.</dd>
+          <dt>Type</dt><dd><a href="https://github.com/AlistairMcCready/Special-Gothic">Special Gothic</a>, SIL Open Font License.</dd>
+          <dt>Sound</dt><dd>Free recordings (CC0 or public domain) by Kenney, OpenGameArt contributors, the USC sound archive, Nicholas Judy, Freesound contributors and Peter Stets, layered with sounds made from scratch.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</dialog>
+<main class="plain" hidden></main>
+<noscript><p class="wait">This page needs JavaScript to draw the figure.</p></noscript>
+<script type="module">
+import { plain } from './plain.js';
+const content = await (await fetch('/prototypes/explorer/content.json')).json(), about = document.querySelector('.credits');
+document.querySelector('.about').addEventListener('click', () => about.showModal()); document.querySelector('.shut').addEventListener('click', () => about.close());
+about.addEventListener('click', e => { if (e.target === about) about.close(); }); about.addEventListener('keydown', e => e.stopPropagation()); // Escape closes this, not the page under it
+const got = v => document.querySelector('#live .wait').style.setProperty('--got', v); requestAnimationFrame(() => got(.18)); // how much of the wordmark is lit while he loads
+try {
+  const [{ live }, { MUSCLES }, { PLAYS }] = await Promise.all([import('./live.js'), import('./stage.js'), import('./moves.js')]), moment = { badminton: 'Overhead clear', running: 'Running stride', climbing: 'Overhanging wall', gridiron: 'Run into contact' }; got(.45);
+  document.querySelector('.index').innerHTML = MUSCLES.map(m => `<button data-m="${m}">${content.muscles[m].name}</button>`).join('');
+  document.querySelector('.plays').innerHTML = PLAYS.map(s => `<button data-play="${s}"><b>${content.sports[s].name}</b><span>${moment[s] ?? content.sports[s].moment}</span></button>`).join('');
+  await live(document.querySelector('#live'), content);
+} catch (e) { console.error(e); plain(document.querySelector('.plain'), content); window.failed = e.message; }
+window.ready = true;
+</script>
+</body>
+</html>

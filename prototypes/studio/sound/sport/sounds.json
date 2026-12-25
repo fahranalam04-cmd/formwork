@@ -1,0 +1,740 @@
+{
+ "gridiron": {
+  "place": {
+   "s": 13,
+   "peak": 0.11
+  },
+  "crash_1": {
+   "s": 0.35,
+   "peak": 0.7,
+   "pushed": 1.0
+  },
+  "crash_2": {
+   "s": 0.35,
+   "peak": 0.79,
+   "pushed": 1.0
+  },
+  "crash_3": {
+   "s": 0.35,
+   "peak": 0.77,
+   "pushed": 1.0
+  },
+  "cleat_1": {
+   "s": 0.23,
+   "peak": 0.31,
+   "pushed": 1.0
+  },
+  "cleat_2": {
+   "s": 0.26,
+   "peak": 0.26,
+   "pushed": 1.0
+  },
+  "cleat_3": {
+   "s": 0.07,
+   "peak": 0.4,
+   "pushed": 1.0
+  },
+  "fall_1": {
+   "s": 0.7,
+   "peak": 0.55,
+   "pushed": 1.0
+  },
+  "fall_2": {
+   "s": 0.7,
+   "peak": 0.46,
+   "pushed": 1.0
+  },
+  "roar_1": {
+   "s": 3.6,
+   "peak": 0.27,
+   "pushed": 1.0
+  },
+  "roar_2": {
+   "s": 3.6,
+   "peak": 0.26,
+   "pushed": 1.0
+  }
+ },
+ "boxing": {
+  "place": {
+   "s": 14,
+   "peak": 0.15
+  },
+  "bell_1": {
+   "s": 2.2,
+   "peak": 0.23,
+   "pushed": 1.0
+  },
+  "jab_1": {
+   "s": 0.35,
+   "peak": 0.7,
+   "pushed": 1.0
+  },
+  "jab_2": {
+   "s": 0.35,
+   "peak": 0.74,
+   "pushed": 1.0
+  },
+  "jab_3": {
+   "s": 0.35,
+   "peak": 0.84,
+   "pushed": 1.12
+  },
+  "cross_1": {
+   "s": 0.55,
+   "peak": 0.87,
+   "pushed": 1.26
+  },
+  "cross_2": {
+   "s": 0.55,
+   "peak": 0.86,
+   "pushed": 1.18
+  },
+  "cross_3": {
+   "s": 0.55,
+   "peak": 0.82,
+   "pushed": 1.06
+  },
+  "breath_1": {
+   "s": 0.32,
+   "peak": 0.32,
+   "pushed": 1.0
+  },
+  "breath_2": {
+   "s": 0.32,
+   "peak": 0.32,
+   "pushed": 1.0
+  },
+  "breath_3": {
+   "s": 0.22,
+   "peak": 0.31,
+   "pushed": 1.0
+  },
+  "chain_1": {
+   "s": 0.5,
+   "peak": 0.13,
+   "pushed": 1.0
+  },
+  "chain_2": {
+   "s": 0.5,
+   "peak": 0.13,
+   "pushed": 1.0
+  },
+  "step_1": {
+   "s": 0.22,
+   "peak": 0.41,
+   "pushed": 1.0
+  },
+  "step_2": {
+   "s": 0.22,
+   "peak": 0.28,
+   "pushed": 1.0
+  }
+ },
+ "baseball": {
+  "place": {
+   "s": 13,
+   "peak": 0.13
+  },
+  "bat_1": {
+   "s": 0.51,
+   "peak": 0.89,
+   "pushed": 1.53
+  },
+  "bat_2": {
+   "s": 0.51,
+   "peak": 0.9,
+   "pushed": 1.68
+  },
+  "bat_3": {
+   "s": 0.51,
+   "peak": 0.86,
+   "pushed": 1.23
+  },
+  "roar_1": {
+   "s": 4.2,
+   "peak": 0.31,
+   "pushed": 1.0
+  },
+  "roar_2": {
+   "s": 4.2,
+   "peak": 0.28,
+   "pushed": 1.0
+  },
+  "step_1": {
+   "s": 0.15,
+   "peak": 0.24,
+   "pushed": 1.0
+  },
+  "step_2": {
+   "s": 0.15,
+   "peak": 0.25,
+   "pushed": 1.0
+  },
+  "air_1": {
+   "s": 0.4,
+   "peak": 0.28,
+   "pushed": 1.0
+  },
+  "air_2": {
+   "s": 0.4,
+   "peak": 0.32,
+   "pushed": 1.0
+  },
+  "air_3": {
+   "s": 0.4,
+   "peak": 0.29,
+   "pushed": 1.0
+  }
+ },
+ "golf": {
+  "place": {
+   "s": 14,
+   "peak": 0.12
+  },
+  "air_1": {
+   "s": 0.42,
+   "peak": 0.35,
+   "pushed": 1.0
+  },
+  "air_2": {
+   "s": 0.42,
+   "peak": 0.31,
+   "pushed": 1.0
+  },
+  "air_3": {
+   "s": 0.42,
+   "peak": 0.31,
+   "pushed": 1.0
+  },
+  "drive_1": {
+   "s": 0.34,
+   "peak": 0.9,
+   "pushed": 3.09
+  },
+  "drive_2": {
+   "s": 0.34,
+   "peak": 0.9,
+   "pushed": 2.48
+  },
+  "drive_3": {
+   "s": 0.34,
+   "peak": 0.9,
+   "pushed": 2.06
+  },
+  "cup_1": {
+   "s": 0.6,
+   "peak": 0.82,
+   "pushed": 1.03
+  },
+  "cup_2": {
+   "s": 1.4,
+   "peak": 0.46,
+   "pushed": 1.0
+  },
+  "clap_1": {
+   "s": 3.6,
+   "peak": 0.27,
+   "pushed": 1.0
+  },
+  "turf_1": {
+   "s": 0.24,
+   "peak": 0.22,
+   "pushed": 1.0
+  },
+  "turf_2": {
+   "s": 0.24,
+   "peak": 0.19,
+   "pushed": 1.0
+  },
+  "turf_3": {
+   "s": 0.24,
+   "peak": 0.17,
+   "pushed": 1.0
+  }
+ },
+ "basketball": {
+  "place": {
+   "s": 15,
+   "peak": 0.16
+  },
+  "ball_1": {
+   "s": 0.5,
+   "peak": 0.81,
+   "pushed": 1.03
+  },
+  "ball_2": {
+   "s": 0.37,
+   "peak": 0.78,
+   "pushed": 1.0
+  },
+  "ball_3": {
+   "s": 0.6,
+   "peak": 0.79,
+   "pushed": 1.0
+  },
+  "squeak_1": {
+   "s": 0.3,
+   "peak": 0.2,
+   "pushed": 1.0
+  },
+  "squeak_2": {
+   "s": 0.3,
+   "peak": 0.16,
+   "pushed": 1.0
+  },
+  "squeak_3": {
+   "s": 0.32,
+   "peak": 0.13,
+   "pushed": 1.0
+  },
+  "hand_1": {
+   "s": 0.24,
+   "peak": 0.53,
+   "pushed": 1.0
+  },
+  "hand_2": {
+   "s": 0.24,
+   "peak": 0.51,
+   "pushed": 1.0
+  },
+  "hand_3": {
+   "s": 0.24,
+   "peak": 0.55,
+   "pushed": 1.0
+  },
+  "net_1": {
+   "s": 0.44,
+   "peak": 0.51,
+   "pushed": 1.0
+  },
+  "net_2": {
+   "s": 0.45,
+   "peak": 0.61,
+   "pushed": 1.0
+  },
+  "land_1": {
+   "s": 0.3,
+   "peak": 0.31,
+   "pushed": 1.0
+  },
+  "land_2": {
+   "s": 0.3,
+   "peak": 0.39,
+   "pushed": 1.0
+  }
+ },
+ "volleyball": {
+  "place": {
+   "s": 14,
+   "peak": 0.2
+  },
+  "spike_1": {
+   "s": 0.53,
+   "peak": 0.88,
+   "pushed": 1.33
+  },
+  "spike_2": {
+   "s": 0.55,
+   "peak": 0.87,
+   "pushed": 1.32
+  },
+  "spike_3": {
+   "s": 0.52,
+   "peak": 0.9,
+   "pushed": 1.84
+  },
+  "floor_1": {
+   "s": 0.7,
+   "peak": 0.58,
+   "pushed": 1.0
+  },
+  "floor_2": {
+   "s": 0.31,
+   "peak": 0.7,
+   "pushed": 1.0
+  },
+  "squeak_1": {
+   "s": 0.28,
+   "peak": 0.1,
+   "pushed": 1.0
+  },
+  "squeak_2": {
+   "s": 0.3,
+   "peak": 0.08,
+   "pushed": 1.0
+  },
+  "step_1": {
+   "s": 0.3,
+   "peak": 0.29,
+   "pushed": 1.0
+  },
+  "step_2": {
+   "s": 0.3,
+   "peak": 0.36,
+   "pushed": 1.0
+  }
+ },
+ "martial-arts": {
+  "place": {
+   "s": 13,
+   "peak": 0.15
+  },
+  "kick_1": {
+   "s": 0.42,
+   "peak": 0.87,
+   "pushed": 1.29
+  },
+  "kick_2": {
+   "s": 0.42,
+   "peak": 0.88,
+   "pushed": 1.32
+  },
+  "kick_3": {
+   "s": 0.42,
+   "peak": 0.86,
+   "pushed": 1.2
+  },
+  "kick_4": {
+   "s": 0.42,
+   "peak": 0.78,
+   "pushed": 1.0
+  },
+  "breath_1": {
+   "s": 0.22,
+   "peak": 0.27,
+   "pushed": 1.0
+  },
+  "breath_2": {
+   "s": 0.22,
+   "peak": 0.3,
+   "pushed": 1.0
+  },
+  "breath_3": {
+   "s": 0.22,
+   "peak": 0.3,
+   "pushed": 1.0
+  },
+  "breath_4": {
+   "s": 0.22,
+   "peak": 0.33,
+   "pushed": 1.0
+  },
+  "foot_1": {
+   "s": 0.24,
+   "peak": 0.52,
+   "pushed": 1.0
+  },
+  "foot_2": {
+   "s": 0.24,
+   "peak": 0.58,
+   "pushed": 1.0
+  },
+  "foot_3": {
+   "s": 0.24,
+   "peak": 0.4,
+   "pushed": 1.0
+  }
+ },
+ "tennis": {
+  "place": {
+   "s": 13,
+   "peak": 0.15
+  },
+  "serve_1": {
+   "s": 0.36,
+   "peak": 0.88,
+   "pushed": 1.42
+  },
+  "serve_2": {
+   "s": 0.36,
+   "peak": 0.89,
+   "pushed": 1.54
+  },
+  "serve_3": {
+   "s": 0.36,
+   "peak": 0.88,
+   "pushed": 1.37
+  },
+  "court_1": {
+   "s": 0.3,
+   "peak": 0.89,
+   "pushed": 1.49
+  },
+  "court_2": {
+   "s": 0.3,
+   "peak": 0.89,
+   "pushed": 1.51
+  },
+  "court_3": {
+   "s": 0.3,
+   "peak": 0.88,
+   "pushed": 1.41
+  },
+  "out_1": {
+   "s": 0.24,
+   "peak": 0.2,
+   "pushed": 1.0
+  },
+  "out_2": {
+   "s": 0.24,
+   "peak": 0.21,
+   "pushed": 1.0
+  },
+  "step_1": {
+   "s": 0.23,
+   "peak": 0.3,
+   "pushed": 1.0
+  },
+  "step_2": {
+   "s": 0.22,
+   "peak": 0.29,
+   "pushed": 1.0
+  }
+ },
+ "badminton": {
+  "place": {
+   "s": 13,
+   "peak": 0.15
+  },
+  "smash_1": {
+   "s": 0.4,
+   "peak": 0.9,
+   "pushed": 1.88
+  },
+  "smash_2": {
+   "s": 0.6,
+   "peak": 0.89,
+   "pushed": 1.62
+  },
+  "smash_3": {
+   "s": 0.55,
+   "peak": 0.89,
+   "pushed": 1.56
+  },
+  "squeak_1": {
+   "s": 0.34,
+   "peak": 0.3,
+   "pushed": 1.0
+  },
+  "squeak_2": {
+   "s": 0.28,
+   "peak": 0.09,
+   "pushed": 1.0
+  },
+  "squeak_3": {
+   "s": 0.3,
+   "peak": 0.09,
+   "pushed": 1.0
+  },
+  "step_1": {
+   "s": 0.26,
+   "peak": 0.24,
+   "pushed": 1.0
+  },
+  "step_2": {
+   "s": 0.26,
+   "peak": 0.29,
+   "pushed": 1.0
+  },
+  "drop_1": {
+   "s": 0.2,
+   "peak": 0.16,
+   "pushed": 1.0
+  },
+  "drop_2": {
+   "s": 0.2,
+   "peak": 0.17,
+   "pushed": 1.0
+  },
+  "drop_3": {
+   "s": 0.2,
+   "peak": 0.18,
+   "pushed": 1.0
+  }
+ },
+ "football": {
+  "place": {
+   "s": 14,
+   "peak": 0.11
+  },
+  "boot_1": {
+   "s": 0.3,
+   "peak": 0.87,
+   "pushed": 1.25
+  },
+  "boot_2": {
+   "s": 0.3,
+   "peak": 0.65,
+   "pushed": 1.0
+  },
+  "boot_3": {
+   "s": 0.3,
+   "peak": 0.9,
+   "pushed": 1.8
+  },
+  "net_1": {
+   "s": 0.5,
+   "peak": 0.56,
+   "pushed": 1.0
+  },
+  "net_2": {
+   "s": 0.5,
+   "peak": 0.6,
+   "pushed": 1.0
+  },
+  "goal_1": {
+   "s": 5.2,
+   "peak": 0.56,
+   "pushed": 1.0
+  },
+  "goal_2": {
+   "s": 5.2,
+   "peak": 0.57,
+   "pushed": 1.0
+  },
+  "step_1": {
+   "s": 0.21,
+   "peak": 0.23,
+   "pushed": 1.0
+  },
+  "step_2": {
+   "s": 0.24,
+   "peak": 0.21,
+   "pushed": 1.0
+  },
+  "roll_1": {
+   "s": 0.24,
+   "peak": 0.21,
+   "pushed": 1.0
+  },
+  "roll_2": {
+   "s": 0.24,
+   "peak": 0.19,
+   "pushed": 1.0
+  },
+  "roll_3": {
+   "s": 0.24,
+   "peak": 0.17,
+   "pushed": 1.0
+  }
+ },
+ "swimming": {
+  "place": {
+   "s": 14,
+   "peak": 0.24
+  },
+  "stroke_1": {
+   "s": 0.83,
+   "peak": 0.88,
+   "pushed": 1.41
+  },
+  "stroke_2": {
+   "s": 0.83,
+   "peak": 0.79,
+   "pushed": 1.0
+  },
+  "stroke_3": {
+   "s": 0.83,
+   "peak": 0.83,
+   "pushed": 1.06
+  },
+  "air_1": {
+   "s": 0.42,
+   "peak": 0.17,
+   "pushed": 1.0
+  },
+  "air_2": {
+   "s": 0.4,
+   "peak": 0.17,
+   "pushed": 1.0
+  }
+ },
+ "climbing": {
+  "place": {
+   "s": 14,
+   "peak": 0.15
+  },
+  "hold_1": {
+   "s": 0.36,
+   "peak": 0.9,
+   "pushed": 2.02
+  },
+  "hold_2": {
+   "s": 0.36,
+   "peak": 0.86,
+   "pushed": 1.19
+  },
+  "hold_3": {
+   "s": 0.36,
+   "peak": 0.87,
+   "pushed": 1.31
+  },
+  "air_1": {
+   "s": 0.95,
+   "peak": 0.2,
+   "pushed": 1.0
+  },
+  "air_2": {
+   "s": 0.95,
+   "peak": 0.28,
+   "pushed": 1.0
+  },
+  "toe_1": {
+   "s": 0.22,
+   "peak": 0.39,
+   "pushed": 1.0
+  },
+  "toe_2": {
+   "s": 0.22,
+   "peak": 0.29,
+   "pushed": 1.0
+  }
+ },
+ "running": {
+  "step_1": {
+   "s": 0.26,
+   "peak": 0.85,
+   "pushed": 1.14
+  },
+  "step_2": {
+   "s": 0.26,
+   "peak": 0.81,
+   "pushed": 1.03
+  },
+  "step_3": {
+   "s": 0.26,
+   "peak": 0.69,
+   "pushed": 1.0
+  },
+  "step_4": {
+   "s": 0.26,
+   "peak": 0.78,
+   "pushed": 1.0
+  },
+  "in_1": {
+   "s": 0.36,
+   "peak": 0.19,
+   "pushed": 1.0
+  },
+  "in_2": {
+   "s": 0.36,
+   "peak": 0.15,
+   "pushed": 1.0
+  },
+  "out_1": {
+   "s": 0.34,
+   "peak": 0.2,
+   "pushed": 1.0
+  },
+  "out_2": {
+   "s": 0.34,
+   "peak": 0.27,
+   "pushed": 1.0
+  },
+  "place": {
+   "s": 14,
+   "peak": 0.16
+  }
+ }
+}

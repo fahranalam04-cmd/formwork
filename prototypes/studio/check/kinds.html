@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#16181c}</style>
+<script type="importmap">{"imports":{"three":"/prototypes/storyboard/render/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three'; const get = async (n, T) => new T(await (await fetch('/body/assets/figure/' + n)).arrayBuffer()), q = new URLSearchParams(location.search);
+const [v, f, k] = await Promise.all([get(q.get('v') ?? 'rest.v.bin', Float32Array), get('f.bin', Uint32Array), get('kind.bin', Uint8Array)]), pal = ['#ff5a93','#35c5ea','#7a7aff','#14cc98','#8450ff','#c65cff','#a6ebb8','#38d58c','#6f55ee','#2f74ff','#ea6ad3','#1fdcf2','#a99bf2','#dd48ec','#31b1fb','#a25cfb','#14dd8e','#8a8cfc','#6fe07c','#8fc0ff','#888','#c8b070','#e8e4da','#b89f94','#ff2020'].map(c => new THREE.Color(c)), c = new Float32Array(v.length); k.forEach((x, i) => pal[x].toArray(c, i * 3));
+const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(v, 3)); g.setAttribute('color', new THREE.BufferAttribute(c, 3)); g.setIndex(new THREE.BufferAttribute(f, 1)); g.computeVertexNormals();
+const W = innerWidth, H = innerHeight, r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, H); document.body.append(r.domElement); const s = new THREE.Scene(); s.add(new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .6, side: 2 })), new THREE.HemisphereLight('#fff', '#445', 1.6));
+const y = +(q.get('yaw') ?? 0) * Math.PI / 180, h = +(q.get('h') ?? 190), at = +(q.get('at') ?? 90), cam = new THREE.OrthographicCamera(-h / 2 * W / H, h / 2 * W / H, h / 2, -h / 2, 1, 2000); cam.position.set(Math.sin(y) * 500, at, Math.cos(y) * 500); cam.lookAt(0, at, 0); const D = new THREE.DirectionalLight('#fff', 2.2); D.position.copy(cam.position).add(new THREE.Vector3(150, 250, 0)); s.add(D); r.render(s, cam); window.ready = true;
+</script>

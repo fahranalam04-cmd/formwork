@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#07080a}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/prototypes/storyboard/render/node_modules/three/build/three.module.js","three/addons/":"/prototypes/storyboard/render/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+// one dark studio, any body: ?m=<glb under body/assets>&yaw=0&at=y&h=framed height&smooth=1
+import * as THREE from 'three'; import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'; import * as BGU from 'three/addons/utils/BufferGeometryUtils.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js'; import { RenderPass } from 'three/addons/postprocessing/RenderPass.js'; import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js'; import { OutputPass } from 'three/addons/postprocessing/OutputPass.js'; import { RectAreaLightUniformsLib } from 'three/addons/lights/RectAreaLightUniformsLib.js';
+const q = new URLSearchParams(location.search), W = innerWidth, H = innerHeight, r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, H); r.toneMapping = THREE.AgXToneMapping; r.toneMappingExposure = 1.25; r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; document.body.append(r.domElement); RectAreaLightUniformsLib.init();
+const s = new THREE.Scene(); s.background = new THREE.Color('#07080a');
+const g = await new GLTFLoader().loadAsync('/body/assets/' + q.get('m')), root = g.scene; root.updateMatrixWorld(true);
+const box = new THREE.Box3().setFromObject(root), k = 180 / (box.max.y - box.min.y), c = box.getCenter(new THREE.Vector3());
+const all = new THREE.Group(), mat = new THREE.MeshPhysicalMaterial({ color: '#4a4e55', roughness: .46, metalness: .0, sheen: .3, sheenRoughness: .5, sheenColor: '#9fb4d0', clearcoat: .12, clearcoatRoughness: .5 }); let n = 0;
+root.traverse(o => { if (!o.isMesh) return; let e = o.geometry.clone().applyMatrix4(o.matrixWorld); if (q.get('smooth')) { for (const a of Object.keys(e.attributes)) if (a !== 'position') e.deleteAttribute(a); e = BGU.mergeVertices(e, 1e-5); e.computeVertexNormals(); } n += (e.index?.count ?? e.attributes.position.count) / 3; const m = new THREE.Mesh(e, mat); m.castShadow = m.receiveShadow = true; all.add(m); });
+all.scale.setScalar(k); all.position.set(-c.x * k, -box.min.y * k, -c.z * k); s.add(all);
+const spot = (x, y, z, col, i, a = .5) => { const l = new THREE.SpotLight(col, i, 0, a, .9, 0); l.position.set(x, y, z); l.target.position.set(0, 100, 0); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); l.shadow.bias = -.0004; l.shadow.normalBias = .6; l.shadow.radius = 5; l.shadow.camera.near = 50; l.shadow.camera.far = 900; s.add(l, l.target); };
+spot(-190, 300, 210, '#eef3ff', 3.4); spot(260, 230, -260, '#b9ccff', 6.5); spot(-280, 190, -220, '#dfe8ff', 4.2); s.add(new THREE.HemisphereLight('#7f92b0', '#0a0b0d', .28));
+const h = +(q.get('h') ?? 200), at = +(q.get('at') ?? 92), yaw = +(q.get('yaw') ?? 0) * Math.PI / 180, cam = new THREE.PerspectiveCamera(22, W / H, 10, 3000), d = h / 2 / Math.tan(11 * Math.PI / 180); cam.position.set(Math.sin(yaw) * d + (+(q.get('x') ?? 0)), at + 4, Math.cos(yaw) * d); cam.lookAt(+(q.get('x') ?? 0), at, 0);
+const comp = new EffectComposer(r, new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: 4 })); comp.addPass(new RenderPass(s, cam)); const ao = new GTAOPass(s, cam, W, H); ao.updateGtaoMaterial({ radius: 6, thickness: 4, scale: 1.4, samples: 24 }); comp.addPass(ao); comp.addPass(new OutputPass()); comp.render(); comp.render(); window.tris = n; window.meshes = all.children.length; window.ready = true;
+</script>

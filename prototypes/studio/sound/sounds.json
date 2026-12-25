@@ -1,0 +1,968 @@
+{
+ "lock_s_1": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.394,
+  "squash": 1.0
+ },
+ "lock_m_1": {
+  "s": 0.36,
+  "ch": 1,
+  "peak": 0.445,
+  "squash": 1.0
+ },
+ "lock_l_1": {
+  "s": 0.6,
+  "ch": 1,
+  "peak": 0.479,
+  "squash": 1.0
+ },
+ "lock_s_2": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.497,
+  "squash": 1.0
+ },
+ "lock_m_2": {
+  "s": 0.36,
+  "ch": 1,
+  "peak": 0.46,
+  "squash": 1.0
+ },
+ "lock_l_2": {
+  "s": 0.6,
+  "ch": 1,
+  "peak": 0.419,
+  "squash": 1.0
+ },
+ "lock_s_3": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.494,
+  "squash": 1.0
+ },
+ "lock_m_3": {
+  "s": 0.36,
+  "ch": 1,
+  "peak": 0.457,
+  "squash": 1.0
+ },
+ "lock_l_3": {
+  "s": 0.6,
+  "ch": 1,
+  "peak": 0.521,
+  "squash": 1.0
+ },
+ "lock_s_4": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.653,
+  "squash": 1.0
+ },
+ "lock_m_4": {
+  "s": 0.36,
+  "ch": 1,
+  "peak": 0.633,
+  "squash": 1.0
+ },
+ "lock_l_4": {
+  "s": 0.6,
+  "ch": 1,
+  "peak": 0.653,
+  "squash": 1.0
+ },
+ "foot_1": {
+  "s": 0.8,
+  "ch": 1,
+  "peak": 0.42,
+  "squash": 1.0
+ },
+ "foot_2": {
+  "s": 0.8,
+  "ch": 1,
+  "peak": 0.449,
+  "squash": 1.0
+ },
+ "chip_1": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.765,
+  "squash": 1.0
+ },
+ "chip_2": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.76,
+  "squash": 1.0
+ },
+ "chip_3": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.838,
+  "squash": 1.14
+ },
+ "chip_4": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.801,
+  "squash": 1.01
+ },
+ "chip_5": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.779,
+  "squash": 1.0
+ },
+ "ring": {
+  "s": 2.6,
+  "ch": 1,
+  "peak": 0.207,
+  "squash": 1.0
+ },
+ "head": {
+  "s": 3.4,
+  "ch": 2,
+  "peak": 0.757,
+  "squash": 1.0
+ },
+ "wave": {
+  "s": 1.7,
+  "ch": 2,
+  "peak": 0.125,
+  "squash": 1.0
+ },
+ "rise": {
+  "s": 5.1,
+  "ch": 2,
+  "peak": 0.098,
+  "squash": 1.0
+ },
+ "breath": {
+  "s": 0.56,
+  "ch": 2,
+  "peak": 0.067,
+  "squash": 1.0
+ },
+ "enter": {
+  "s": 1.5,
+  "ch": 2,
+  "peak": 0.382,
+  "squash": 1.0
+ },
+ "fly_1": {
+  "s": 0.52,
+  "ch": 1,
+  "peak": 0.079,
+  "squash": 1.0
+ },
+ "fly_2": {
+  "s": 0.52,
+  "ch": 1,
+  "peak": 0.109,
+  "squash": 1.0
+ },
+ "fly_3": {
+  "s": 0.52,
+  "ch": 1,
+  "peak": 0.077,
+  "squash": 1.0
+ },
+ "fly_4": {
+  "s": 0.52,
+  "ch": 1,
+  "peak": 0.078,
+  "squash": 1.0
+ },
+ "tick_1": {
+  "s": 0.24,
+  "ch": 1,
+  "peak": 0.094,
+  "squash": 1.0
+ },
+ "tick_2": {
+  "s": 0.24,
+  "ch": 1,
+  "peak": 0.11,
+  "squash": 1.0
+ },
+ "tick_3": {
+  "s": 0.24,
+  "ch": 1,
+  "peak": 0.107,
+  "squash": 1.0
+ },
+ "tick_4": {
+  "s": 0.24,
+  "ch": 1,
+  "peak": 0.126,
+  "squash": 1.0
+ },
+ "tick_5": {
+  "s": 0.24,
+  "ch": 1,
+  "peak": 0.11,
+  "squash": 1.0
+ },
+ "tick_6": {
+  "s": 0.24,
+  "ch": 1,
+  "peak": 0.104,
+  "squash": 1.0
+ },
+ "glide_1": {
+  "s": 1.05,
+  "ch": 2,
+  "peak": 0.089,
+  "squash": 1.0
+ },
+ "glide_2": {
+  "s": 1.05,
+  "ch": 2,
+  "peak": 0.088,
+  "squash": 1.0
+ },
+ "glide_3": {
+  "s": 1.05,
+  "ch": 2,
+  "peak": 0.1,
+  "squash": 1.0
+ },
+ "choose": {
+  "s": 0.36,
+  "ch": 1,
+  "peak": 0.263,
+  "squash": 1.0
+ },
+ "back": {
+  "s": 0.301,
+  "ch": 1,
+  "peak": 0.168,
+  "squash": 1.0
+ },
+ "arrive": {
+  "s": 3.15,
+  "ch": 2,
+  "peak": 0.18,
+  "squash": 1.0
+ },
+ "depart": {
+  "s": 1.3,
+  "ch": 2,
+  "peak": 0.137,
+  "squash": 1.0
+ },
+ "grip": {
+  "s": 0.473,
+  "ch": 1,
+  "peak": 0.124,
+  "squash": 1.0
+ },
+ "pull_1": {
+  "s": 1.25,
+  "ch": 1,
+  "peak": 0.216,
+  "squash": 1.0
+ },
+ "pull_2": {
+  "s": 1.25,
+  "ch": 1,
+  "peak": 0.175,
+  "squash": 1.0
+ },
+ "pull_3": {
+  "s": 1.25,
+  "ch": 1,
+  "peak": 0.178,
+  "squash": 1.0
+ },
+ "return_1": {
+  "s": 2.1,
+  "ch": 1,
+  "peak": 0.122,
+  "squash": 1.0
+ },
+ "return_2": {
+  "s": 2.1,
+  "ch": 1,
+  "peak": 0.132,
+  "squash": 1.0
+ },
+ "return_3": {
+  "s": 2.1,
+  "ch": 1,
+  "peak": 0.123,
+  "squash": 1.0
+ },
+ "down_1": {
+  "s": 0.662,
+  "ch": 1,
+  "peak": 0.228,
+  "squash": 1.0
+ },
+ "down_2": {
+  "s": 0.662,
+  "ch": 1,
+  "peak": 0.215,
+  "squash": 1.0
+ },
+ "down_3": {
+  "s": 0.629,
+  "ch": 1,
+  "peak": 0.331,
+  "squash": 1.0
+ },
+ "stone/swing_1": {
+  "s": 0.62,
+  "ch": 2,
+  "peak": 0.217,
+  "squash": 1.0
+ },
+ "stone/swing_2": {
+  "s": 0.62,
+  "ch": 2,
+  "peak": 0.205,
+  "squash": 1.0
+ },
+ "stone/swing_3": {
+  "s": 0.62,
+  "ch": 2,
+  "peak": 0.203,
+  "squash": 1.0
+ },
+ "hit_string": {
+  "s": 0.16,
+  "ch": 1,
+  "peak": 0.583,
+  "squash": 1.0
+ },
+ "hit_click": {
+  "s": 0.1,
+  "ch": 1,
+  "peak": 0.826,
+  "squash": 1.09
+ },
+ "hit_ball": {
+  "s": 0.517,
+  "ch": 1,
+  "peak": 0.604,
+  "squash": 1.0
+ },
+ "stone/step_1": {
+  "s": 0.11,
+  "ch": 1,
+  "peak": 0.279,
+  "squash": 1.0
+ },
+ "stone/step_2": {
+  "s": 0.11,
+  "ch": 1,
+  "peak": 0.262,
+  "squash": 1.0
+ },
+ "stone/swish_1": {
+  "s": 0.172,
+  "ch": 1,
+  "peak": 0.213,
+  "squash": 1.0
+ },
+ "stone/swish_2": {
+  "s": 0.172,
+  "ch": 1,
+  "peak": 0.175,
+  "squash": 1.0
+ },
+ "stone/net_1": {
+  "s": 0.3,
+  "ch": 1,
+  "peak": 0.3,
+  "squash": 1.0
+ },
+ "stone/net_2": {
+  "s": 0.3,
+  "ch": 1,
+  "peak": 0.299,
+  "squash": 1.0
+ },
+ "stone/bounce_1": {
+  "s": 0.15,
+  "ch": 1,
+  "peak": 0.417,
+  "squash": 1.0
+ },
+ "stone/bounce_2": {
+  "s": 0.15,
+  "ch": 1,
+  "peak": 0.432,
+  "squash": 1.0
+ },
+ "stone/bounce_3": {
+  "s": 0.15,
+  "ch": 1,
+  "peak": 0.407,
+  "squash": 1.0
+ },
+ "stone/court_1": {
+  "s": 0.085,
+  "ch": 1,
+  "peak": 0.624,
+  "squash": 1.0
+ },
+ "stone/court_2": {
+  "s": 0.085,
+  "ch": 1,
+  "peak": 0.371,
+  "squash": 1.0
+ },
+ "stone/land_grass": {
+  "s": 0.133,
+  "ch": 1,
+  "peak": 0.227,
+  "squash": 1.0
+ },
+ "stone/land_shuttle": {
+  "s": 0.092,
+  "ch": 1,
+  "peak": 0.079,
+  "squash": 1.0
+ },
+ "stone/cup": {
+  "s": 0.225,
+  "ch": 1,
+  "peak": 0.26,
+  "squash": 1.0
+ },
+ "stone/hold_1": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.208,
+  "squash": 1.0
+ },
+ "stone/hold_2": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.258,
+  "squash": 1.0
+ },
+ "stone/hold_3": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.261,
+  "squash": 1.0
+ },
+ "stone/hold_4": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.247,
+  "squash": 1.0
+ },
+ "stone/toe_1": {
+  "s": 0.12,
+  "ch": 1,
+  "peak": 0.137,
+  "squash": 1.0
+ },
+ "stone/toe_2": {
+  "s": 0.12,
+  "ch": 1,
+  "peak": 0.118,
+  "squash": 1.0
+ },
+ "stone/pads_1": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.499,
+  "squash": 1.0
+ },
+ "stone/pads_2": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.568,
+  "squash": 1.0
+ },
+ "stone/pads_3": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.497,
+  "squash": 1.0
+ },
+ "stone/fall_1": {
+  "s": 0.22,
+  "ch": 1,
+  "peak": 0.364,
+  "squash": 1.0
+ },
+ "stone/fall_2": {
+  "s": 0.22,
+  "ch": 1,
+  "peak": 0.344,
+  "squash": 1.0
+ },
+ "stone/turf_1": {
+  "s": 0.102,
+  "ch": 1,
+  "peak": 0.176,
+  "squash": 1.0
+ },
+ "stone/turf_2": {
+  "s": 0.102,
+  "ch": 1,
+  "peak": 0.206,
+  "squash": 1.0
+ },
+ "stone/turf_3": {
+  "s": 0.102,
+  "ch": 1,
+  "peak": 0.229,
+  "squash": 1.0
+ },
+ "switch": {
+  "s": 0.189,
+  "ch": 1,
+  "peak": 0.106,
+  "squash": 1.0
+ },
+ "bed": {
+  "s": 14,
+  "ch": 2,
+  "peak": 0.4,
+  "squash": 1
+ },
+ "stone/bat_1": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.703,
+  "squash": 1.0
+ },
+ "stone/bat_2": {
+  "s": 0.22,
+  "ch": 1,
+  "peak": 0.717,
+  "squash": 1.0
+ },
+ "stone/bat_3": {
+  "s": 0.12,
+  "ch": 1,
+  "peak": 0.718,
+  "squash": 1.0
+ },
+ "stone/palm_1": {
+  "s": 0.15,
+  "ch": 1,
+  "peak": 0.536,
+  "squash": 1.0
+ },
+ "stone/palm_2": {
+  "s": 0.15,
+  "ch": 1,
+  "peak": 0.517,
+  "squash": 1.0
+ },
+ "stone/palm_3": {
+  "s": 0.15,
+  "ch": 1,
+  "peak": 0.755,
+  "squash": 1.0
+ },
+ "stone/volley_1": {
+  "s": 0.13,
+  "ch": 1,
+  "peak": 0.6,
+  "squash": 1.0
+ },
+ "stone/volley_2": {
+  "s": 0.13,
+  "ch": 1,
+  "peak": 0.472,
+  "squash": 1.0
+ },
+ "stone/volley_3": {
+  "s": 0.13,
+  "ch": 1,
+  "peak": 0.533,
+  "squash": 1.0
+ },
+ "stone/punch_1": {
+  "s": 0.17,
+  "ch": 1,
+  "peak": 0.617,
+  "squash": 1.0
+ },
+ "stone/punch_2": {
+  "s": 0.17,
+  "ch": 1,
+  "peak": 0.691,
+  "squash": 1.0
+ },
+ "stone/punch_3": {
+  "s": 0.17,
+  "ch": 1,
+  "peak": 0.735,
+  "squash": 1.0
+ },
+ "stone/splash_1": {
+  "s": 0.255,
+  "ch": 1,
+  "peak": 0.333,
+  "squash": 1.0
+ },
+ "stone/splash_2": {
+  "s": 0.255,
+  "ch": 1,
+  "peak": 0.3,
+  "squash": 1.0
+ },
+ "stone/splash_3": {
+  "s": 0.255,
+  "ch": 1,
+  "peak": 0.376,
+  "squash": 1.0
+ },
+ "stone/kick_1": {
+  "s": 0.17,
+  "ch": 1,
+  "peak": 0.124,
+  "squash": 1.0
+ },
+ "stone/kick_2": {
+  "s": 0.17,
+  "ch": 1,
+  "peak": 0.103,
+  "squash": 1.0
+ },
+ "stone/sole_1": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.089,
+  "squash": 1.0
+ },
+ "stone/canvas_1": {
+  "s": 0.12,
+  "ch": 1,
+  "peak": 0.106,
+  "squash": 1.0
+ },
+ "stone/sole_2": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.109,
+  "squash": 1.0
+ },
+ "stone/canvas_2": {
+  "s": 0.12,
+  "ch": 1,
+  "peak": 0.091,
+  "squash": 1.0
+ },
+ "stone/shuttle_1": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.477,
+  "squash": 1.0
+ },
+ "stone/shuttle_2": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.674,
+  "squash": 1.0
+ },
+ "stone/shuttle_3": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.48,
+  "squash": 1.0
+ },
+ "stone/racket_1": {
+  "s": 0.13,
+  "ch": 1,
+  "peak": 0.727,
+  "squash": 1.0
+ },
+ "stone/racket_2": {
+  "s": 0.13,
+  "ch": 1,
+  "peak": 0.721,
+  "squash": 1.0
+ },
+ "stone/racket_3": {
+  "s": 0.13,
+  "ch": 1,
+  "peak": 0.615,
+  "squash": 1.0
+ },
+ "stone/club_1": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.597,
+  "squash": 1.0
+ },
+ "stone/club_2": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.593,
+  "squash": 1.0
+ },
+ "stone/club_3": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.638,
+  "squash": 1.0
+ },
+ "stone/boot_1": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.85,
+  "squash": 1.2
+ },
+ "stone/boot_2": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.836,
+  "squash": 1.13
+ },
+ "stone/boot_3": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.834,
+  "squash": 1.12
+ },
+ "stone/step_3": {
+  "s": 0.11,
+  "ch": 1,
+  "peak": 0.282,
+  "squash": 1.0
+ },
+ "stone/release_1": {
+  "s": 0.07,
+  "ch": 1,
+  "peak": 0.116,
+  "squash": 1.0
+ },
+ "stone/release_2": {
+  "s": 0.07,
+  "ch": 1,
+  "peak": 0.105,
+  "squash": 1.0
+ },
+ "stone/court_3": {
+  "s": 0.085,
+  "ch": 1,
+  "peak": 0.452,
+  "squash": 1.0
+ },
+ "plates_1": {
+  "s": 0.3,
+  "ch": 1,
+  "peak": 0.386,
+  "squash": 1.0
+ },
+ "plates_2": {
+  "s": 0.3,
+  "ch": 1,
+  "peak": 0.459,
+  "squash": 1.0
+ },
+ "plates_3": {
+  "s": 0.3,
+  "ch": 1,
+  "peak": 0.364,
+  "squash": 1.0
+ },
+ "bar_1": {
+  "s": 0.12,
+  "ch": 1,
+  "peak": 0.227,
+  "squash": 1.0
+ },
+ "bar_2": {
+  "s": 0.12,
+  "ch": 1,
+  "peak": 0.239,
+  "squash": 1.0
+ },
+ "bar_3": {
+  "s": 0.12,
+  "ch": 1,
+  "peak": 0.286,
+  "squash": 1.0
+ },
+ "bell_1": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.225,
+  "squash": 1.0
+ },
+ "bell_2": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.316,
+  "squash": 1.0
+ },
+ "bell_3": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.201,
+  "squash": 1.0
+ },
+ "rig_1": {
+  "s": 0.15,
+  "ch": 1,
+  "peak": 0.228,
+  "squash": 1.0
+ },
+ "rig_2": {
+  "s": 0.15,
+  "ch": 1,
+  "peak": 0.219,
+  "squash": 1.0
+ },
+ "rig_3": {
+  "s": 0.15,
+  "ch": 1,
+  "peak": 0.228,
+  "squash": 1.0
+ },
+ "tread_1": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.161,
+  "squash": 1.0
+ },
+ "tread_2": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.255,
+  "squash": 1.0
+ },
+ "tread_3": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.177,
+  "squash": 1.0
+ },
+ "tread_4": {
+  "s": 0.09,
+  "ch": 1,
+  "peak": 0.178,
+  "squash": 1.0
+ },
+ "jump_1": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.333,
+  "squash": 1.0
+ },
+ "jump_2": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.323,
+  "squash": 1.0
+ },
+ "jump_3": {
+  "s": 0.2,
+  "ch": 1,
+  "peak": 0.356,
+  "squash": 1.0
+ },
+ "mat_1": {
+  "s": 0.125,
+  "ch": 1,
+  "peak": 0.194,
+  "squash": 1.0
+ },
+ "mat_2": {
+  "s": 0.13,
+  "ch": 1,
+  "peak": 0.156,
+  "squash": 1.0
+ },
+ "mat_3": {
+  "s": 0.13,
+  "ch": 1,
+  "peak": 0.161,
+  "squash": 1.0
+ },
+ "mat_4": {
+  "s": 0.13,
+  "ch": 1,
+  "peak": 0.189,
+  "squash": 1.0
+ },
+ "seat_1": {
+  "s": 0.16,
+  "ch": 1,
+  "peak": 0.26,
+  "squash": 1.0
+ },
+ "seat_2": {
+  "s": 0.16,
+  "ch": 1,
+  "peak": 0.164,
+  "squash": 1.0
+ },
+ "seat_3": {
+  "s": 0.16,
+  "ch": 1,
+  "peak": 0.157,
+  "squash": 1.0
+ },
+ "lever_1": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.26,
+  "squash": 1.0
+ },
+ "lever_2": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.231,
+  "squash": 1.0
+ },
+ "lever_3": {
+  "s": 0.14,
+  "ch": 1,
+  "peak": 0.212,
+  "squash": 1.0
+ },
+ "band_1": {
+  "s": 0.16,
+  "ch": 1,
+  "peak": 0.19,
+  "squash": 1.0
+ },
+ "band_2": {
+  "s": 0.16,
+  "ch": 1,
+  "peak": 0.125,
+  "squash": 1.0
+ },
+ "wall_1": {
+  "s": 0.18,
+  "ch": 1,
+  "peak": 0.206,
+  "squash": 1.0
+ },
+ "wall_2": {
+  "s": 0.18,
+  "ch": 1,
+  "peak": 0.255,
+  "squash": 1.0
+ },
+ "still_1": {
+  "s": 0.08,
+  "ch": 1,
+  "peak": 0.158,
+  "squash": 1.0
+ },
+ "still_2": {
+  "s": 0.08,
+  "ch": 1,
+  "peak": 0.154,
+  "squash": 1.0
+ },
+ "still_3": {
+  "s": 0.08,
+  "ch": 1,
+  "peak": 0.143,
+  "squash": 1.0
+ }
+}

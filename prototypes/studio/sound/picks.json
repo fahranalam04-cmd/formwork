@@ -1,0 +1,6 @@
+{
+ "plates-6": ["lock_s", "lock_m", "lock_l", "foot", "chip", "ring", "arrive", "enter"],
+ "b": ["tick", "grip", "pull", "return", "down", "depart", "switch", "rise", "fly", "bed"],
+ "back-5": ["back"],
+ "tock-4": ["choose"]
+}

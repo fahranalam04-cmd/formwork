@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><link rel="icon" href="data:,"><canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"/prototypes/storyboard/render/node_modules/three/build/three.module.js","three/addons/":"/prototypes/storyboard/render/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+// how long each part of making the machine takes
+import { Studio } from '../stage.js'; import { Gather } from '../motes.js'; import * as props from '../props.js'; import { equipmentMaterials } from '/prototypes/storyboard/render/equipment.js';
+const S = new Studio(c), o = window.o = {}, T = (n, f) => { const a = performance.now(), r = f(); o[n] = Math.round(performance.now() - a); return r; }; S.size(1440, 810, 1); await S.load('stand_hero'); S.view({ at: [0, 95, 0], yaw: 0, h: 200 }); S.render(1); const g = (await (await fetch('/body/assets/figure/poses.json')).json()).pulldown_0;
+T('textures', () => equipmentMaterials({})); const G = T('shape', () => props.pulldown(g)); const M = T('points', () => new Gather(G)); S.props.add(G); S.scene.add(M.light); M.set(.5, .5, 1000); S.r.shadowMap.needsUpdate = true; T('first picture', () => { S.render(1); S.near(10, 10, 1); }); S.r.shadowMap.needsUpdate = true; T('second picture', () => { S.render(1); S.near(10, 10, 1); }); let t = 0; G.traverse(m => { if (m.isMesh) t += (m.geometry.index ?? m.geometry.attributes.position).count / 3; }); o.triangles = t; window.ready = true;
+</script>
