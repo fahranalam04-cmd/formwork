@@ -1,0 +1,2321 @@
+{
+  "intro": {
+    "title": "Explore your muscles, move by move",
+    "lead": "Pick any muscle to see exercises and sports for it, and watch the mannequin do the move.",
+    "points": [
+      "Hover a muscle to get a quick preview.",
+      "Click it to see its exercises and sports.",
+      "Each sport link shows how strong the evidence is."
+    ]
+  },
+  "muscles": {
+    "chest": {
+      "name": "Chest",
+      "where": "Front of the upper body",
+      "does": "Pushes your arms forward and brings them together in front of you.",
+      "tease": [
+        "Push-up",
+        "Dumbbell bench press",
+        "Incline dumbbell press"
+      ],
+      "exercises": [
+        "push-up",
+        "dumbbell-bench-press",
+        "incline-dumbbell-press",
+        "cable-fly"
+      ],
+      "sports": [
+        "swimming",
+        "tennis",
+        "badminton",
+        "volleyball",
+        "golf",
+        "boxing"
+      ]
+    },
+    "front-delt": {
+      "name": "Front shoulder",
+      "where": "Front of the shoulder",
+      "does": "Lifts your arm forward and up.",
+      "tease": [
+        "Overhead press",
+        "Front raise",
+        "Incline dumbbell press"
+      ],
+      "exercises": [
+        "overhead-press",
+        "front-raise",
+        "incline-dumbbell-press",
+        "dumbbell-bench-press",
+        "push-up"
+      ],
+      "sports": [
+        "badminton",
+        "basketball",
+        "swimming",
+        "tennis",
+        "volleyball",
+        "boxing"
+      ]
+    },
+    "side-delt": {
+      "name": "Side shoulder",
+      "where": "Outer side of the shoulder",
+      "does": "Lifts your arm out to the side.",
+      "tease": [
+        "Lateral raise",
+        "Cable lateral raise",
+        "Overhead press"
+      ],
+      "exercises": [
+        "lateral-raise",
+        "cable-lateral-raise",
+        "overhead-press",
+        "machine-shoulder-press"
+      ],
+      "sports": [
+        "tennis",
+        "volleyball"
+      ]
+    },
+    "rear-delt": {
+      "name": "Rear shoulder",
+      "where": "Back of the shoulder",
+      "does": "Pulls your arm backward.",
+      "tease": [
+        "Reverse fly",
+        "Face pull",
+        "Seated cable row"
+      ],
+      "exercises": [
+        "reverse-fly",
+        "face-pull",
+        "seated-cable-row",
+        "barbell-row"
+      ],
+      "sports": [
+        "tennis",
+        "badminton"
+      ]
+    },
+    "biceps": {
+      "name": "Biceps",
+      "where": "Front of the upper arm",
+      "does": "Bends your elbow and turns your palm upward.",
+      "tease": [
+        "Dumbbell curl",
+        "Hammer curl",
+        "Barbell curl"
+      ],
+      "exercises": [
+        "dumbbell-curl",
+        "hammer-curl",
+        "barbell-curl",
+        "lat-pulldown",
+        "pull-up"
+      ],
+      "sports": [
+        "climbing",
+        "rowing"
+      ]
+    },
+    "triceps": {
+      "name": "Triceps",
+      "where": "Back of the upper arm",
+      "does": "Straightens your elbow, like when you push something away.",
+      "tease": [
+        "Single-arm triceps pushdown",
+        "Overhead triceps extension",
+        "Push-up"
+      ],
+      "exercises": [
+        "single-arm-pushdown",
+        "overhead-cable-extension",
+        "push-up",
+        "overhead-press",
+        "dumbbell-bench-press"
+      ],
+      "sports": [
+        "badminton",
+        "basketball",
+        "boxing",
+        "swimming"
+      ]
+    },
+    "forearms": {
+      "name": "Forearms",
+      "where": "Between the elbow and wrist",
+      "does": "Moves your wrist and fingers and powers your grip.",
+      "tease": [
+        "Hammer curl",
+        "Wrist curl",
+        "Reverse wrist curl"
+      ],
+      "exercises": [
+        "hammer-curl",
+        "wrist-curl",
+        "reverse-wrist-curl",
+        "farmer-carry",
+        "dead-hang"
+      ],
+      "sports": [
+        "climbing",
+        "tennis",
+        "badminton",
+        "boxing"
+      ]
+    },
+    "abs": {
+      "name": "Abs",
+      "where": "Front of the stomach",
+      "does": "Curls your trunk forward and helps keep your body steady.",
+      "tease": [
+        "Plank",
+        "Dead bug",
+        "Reverse crunch"
+      ],
+      "exercises": [
+        "plank",
+        "dead-bug",
+        "reverse-crunch",
+        "hanging-knee-raise"
+      ],
+      "sports": [
+        "tennis",
+        "volleyball"
+      ]
+    },
+    "obliques": {
+      "name": "Obliques",
+      "where": "Sides of the stomach",
+      "does": "Turns and side-bends your trunk, and helps stop unwanted twisting.",
+      "tease": [
+        "Side plank",
+        "Cable woodchop",
+        "Pallof press (anti-twist press)"
+      ],
+      "exercises": [
+        "side-plank",
+        "cable-woodchop",
+        "pallof-press",
+        "suitcase-carry"
+      ],
+      "sports": [
+        "golf",
+        "badminton",
+        "tennis",
+        "baseball",
+        "swimming"
+      ]
+    },
+    "lats": {
+      "name": "Lats",
+      "where": "Sides of the back, under the armpits",
+      "does": "Pulls your arms down and back toward your body.",
+      "tease": [
+        "Lat pulldown",
+        "Pull-up",
+        "Barbell row"
+      ],
+      "exercises": [
+        "lat-pulldown",
+        "pull-up",
+        "barbell-row",
+        "dumbbell-row",
+        "seated-cable-row",
+        "straight-arm-pulldown"
+      ],
+      "sports": [
+        "swimming",
+        "climbing",
+        "rowing",
+        "golf"
+      ]
+    },
+    "traps": {
+      "name": "Traps",
+      "where": "Between your neck and your shoulders",
+      "does": "Lifts your shoulders and helps your shoulder blades turn as your arms go up.",
+      "tease": [
+        "Shrug",
+        "Face pull",
+        "Farmer carry"
+      ],
+      "exercises": [
+        "shrug",
+        "face-pull",
+        "farmer-carry",
+        "deadlift",
+        "barbell-row"
+      ],
+      "sports": [
+        "badminton",
+        "golf",
+        "tennis",
+        "gridiron",
+        "volleyball",
+        "boxing"
+      ]
+    },
+    "upper-back": {
+      "name": "Upper back",
+      "where": "Over the shoulder blades. Part of it sits under the traps.",
+      "does": "Pulls your shoulder blades together and keeps them steady.",
+      "tease": [
+        "Seated cable row",
+        "One-arm dumbbell row",
+        "Barbell row"
+      ],
+      "exercises": [
+        "seated-cable-row",
+        "dumbbell-row",
+        "barbell-row",
+        "face-pull",
+        "reverse-fly"
+      ],
+      "sports": [
+        "golf",
+        "swimming"
+      ]
+    },
+    "lower-back": {
+      "name": "Lower back",
+      "where": "Bottom of the back, beside the spine",
+      "does": "Holds your spine upright and straightens your back.",
+      "tease": [
+        "Deadlift",
+        "Romanian deadlift",
+        "Back extension"
+      ],
+      "exercises": [
+        "deadlift",
+        "romanian-deadlift",
+        "back-extension",
+        "bird-dog"
+      ],
+      "sports": [
+        "rowing",
+        "tennis",
+        "golf",
+        "gridiron",
+        "baseball",
+        "martial-arts"
+      ]
+    },
+    "glutes": {
+      "name": "Glutes",
+      "where": "Your bottom",
+      "does": "Drives your hips forward and helps keep them level.",
+      "tease": [
+        "Hip thrust",
+        "Romanian deadlift",
+        "Deadlift"
+      ],
+      "exercises": [
+        "hip-thrust",
+        "romanian-deadlift",
+        "deadlift",
+        "bodyweight-squat",
+        "forward-lunge",
+        "side-lying-leg-raise"
+      ],
+      "sports": [
+        "running",
+        "football",
+        "gridiron",
+        "baseball",
+        "boxing",
+        "martial-arts"
+      ]
+    },
+    "quads": {
+      "name": "Quads",
+      "where": "Front of the thigh",
+      "does": "Straightens your knee.",
+      "tease": [
+        "Bodyweight squat",
+        "Back squat",
+        "Forward lunge"
+      ],
+      "exercises": [
+        "bodyweight-squat",
+        "back-squat",
+        "forward-lunge",
+        "leg-extension",
+        "jump-squat"
+      ],
+      "sports": [
+        "football",
+        "rowing",
+        "gridiron",
+        "baseball",
+        "volleyball",
+        "martial-arts",
+        "swimming",
+        "running",
+        "basketball",
+        "tennis",
+        "boxing"
+      ]
+    },
+    "adductors": {
+      "name": "Adductors",
+      "where": "Inner thigh",
+      "does": "Pulls your leg in toward the middle of your body.",
+      "tease": [
+        "Copenhagen plank (inner thigh side plank)",
+        "Side lunge",
+        "Back squat"
+      ],
+      "exercises": [
+        "copenhagen-plank",
+        "lateral-lunge",
+        "back-squat",
+        "adduction-machine"
+      ],
+      "sports": [
+        "football",
+        "ice-hockey"
+      ]
+    },
+    "hamstrings": {
+      "name": "Hamstrings",
+      "where": "Back of the thigh",
+      "does": "Bends your knee and helps push your hips forward.",
+      "tease": [
+        "Seated leg curl",
+        "Nordic curl",
+        "Romanian deadlift"
+      ],
+      "exercises": [
+        "seated-leg-curl",
+        "nordic-curl",
+        "romanian-deadlift",
+        "deadlift"
+      ],
+      "sports": [
+        "running",
+        "rowing",
+        "baseball",
+        "golf"
+      ]
+    },
+    "calves": {
+      "name": "Calves",
+      "where": "Back of the lower leg",
+      "does": "Points your foot down and pushes you off the ground.",
+      "tease": [
+        "Standing calf raise",
+        "Seated calf raise",
+        "Pogo hops"
+      ],
+      "exercises": [
+        "calf-raise",
+        "seated-calf-raise",
+        "pogo-hop",
+        "jump-squat"
+      ],
+      "sports": [
+        "running",
+        "basketball",
+        "gridiron",
+        "baseball",
+        "martial-arts",
+        "football",
+        "volleyball"
+      ]
+    },
+    "shins": {
+      "name": "Shins",
+      "where": "Front of the lower leg",
+      "does": "Pulls your toes up toward your knee.",
+      "tease": [
+        "Tibialis raise (toe lift)",
+        "Heel walk",
+        "Band ankle pull"
+      ],
+      "exercises": [
+        "tibialis-raise",
+        "heel-walk",
+        "band-ankle-pull",
+        "seated-toe-raise"
+      ],
+      "sports": [
+        "running",
+        "football"
+      ]
+    },
+    "neck": {
+      "name": "Neck",
+      "where": "Between the head and shoulders",
+      "does": "Holds your head steady and lets you nod and turn it.",
+      "tease": [
+        "Chin tuck",
+        "Front neck press",
+        "Back neck press"
+      ],
+      "exercises": [
+        "chin-tuck",
+        "neck-press-front",
+        "neck-press-back",
+        "neck-press-side"
+      ],
+      "sports": [
+        "wrestling",
+        "rugby",
+        "gridiron"
+      ]
+    }
+  },
+  "exercises": {
+    "single-arm-pushdown": {
+      "name": "Single-arm triceps pushdown",
+      "gear": "Cable station",
+      "main": [
+        "triceps"
+      ],
+      "helps": [
+        "forearms"
+      ],
+      "how": [
+        "Set the cable high and hold the handle in one hand.",
+        "Tuck your elbow against your side.",
+        "Push down until straight, then return slowly."
+      ],
+      "cue": "Keep your elbow still and move only your forearm.",
+      "mistake": "Swinging your body to push the weight down."
+    },
+    "overhead-cable-extension": {
+      "name": "Overhead triceps extension",
+      "gear": "Cable station",
+      "main": [
+        "triceps"
+      ],
+      "helps": [
+        "abs"
+      ],
+      "how": [
+        "Face away from the cable, holding the rope behind your head.",
+        "Straighten your arms up and forward.",
+        "Bend slowly until you feel a comfortable stretch."
+      ],
+      "cue": "Keep your upper arms in place.",
+      "mistake": "Letting your elbows drift and your lower back arch."
+    },
+    "push-up": {
+      "name": "Push-up",
+      "gear": "No equipment",
+      "main": [
+        "chest",
+        "triceps"
+      ],
+      "helps": [
+        "front-delt",
+        "abs"
+      ],
+      "how": [
+        "Place your hands a bit wider than your shoulders.",
+        "Lower your chest toward the floor, body straight.",
+        "Push back up until your arms are straight."
+      ],
+      "cue": "Move your whole body as one straight line.",
+      "mistake": "Letting your hips sag or stick up."
+    },
+    "dumbbell-bench-press": {
+      "name": "Dumbbell bench press",
+      "gear": "Dumbbells and a flat bench",
+      "main": [
+        "chest"
+      ],
+      "helps": [
+        "triceps",
+        "front-delt"
+      ],
+      "how": [
+        "Lie back with a dumbbell above each shoulder.",
+        "Lower them slowly to the sides of your chest.",
+        "Press up until your arms are straight."
+      ],
+      "cue": "Keep your feet planted and your wrists over your elbows.",
+      "mistake": "Dropping the weights quickly and bouncing out of the bottom."
+    },
+    "incline-dumbbell-press": {
+      "name": "Incline dumbbell press",
+      "gear": "Dumbbells and a tilted bench",
+      "main": [
+        "chest",
+        "front-delt"
+      ],
+      "helps": [
+        "triceps"
+      ],
+      "how": [
+        "Set the bench at a gentle tilt and lie back.",
+        "Lower the dumbbells to your upper chest.",
+        "Press them up over your shoulders."
+      ],
+      "cue": "Use a gentle tilt, not an upright seat.",
+      "mistake": "Arching your back hard to lift more weight."
+    },
+    "cable-fly": {
+      "name": "Cable fly",
+      "gear": "Cable station",
+      "main": [
+        "chest"
+      ],
+      "helps": [
+        "front-delt"
+      ],
+      "how": [
+        "Stand between two cables with arms open, elbows slightly bent.",
+        "Bring your hands down and together, just below your chest.",
+        "Open your arms again slowly."
+      ],
+      "cue": "Keep the same small bend in your elbows.",
+      "mistake": "Turning it into a press by bending your elbows more."
+    },
+    "overhead-press": {
+      "name": "Overhead press",
+      "gear": "Barbell or dumbbells",
+      "main": [
+        "front-delt"
+      ],
+      "helps": [
+        "side-delt",
+        "triceps",
+        "abs"
+      ],
+      "how": [
+        "Hold the weight at shoulder height.",
+        "Squeeze your stomach and press straight up.",
+        "Lower it back to your shoulders with control."
+      ],
+      "cue": "Keep your ribs down and your body tall.",
+      "mistake": "Leaning back and arching your lower back."
+    },
+    "front-raise": {
+      "name": "Front raise",
+      "gear": "Dumbbells",
+      "main": [
+        "front-delt"
+      ],
+      "helps": [
+        "side-delt"
+      ],
+      "how": [
+        "Stand holding the weights in front of your thighs.",
+        "Lift straight arms forward to shoulder height.",
+        "Lower slowly."
+      ],
+      "cue": "Stop around shoulder height.",
+      "mistake": "Swinging from the hips to get the weights up."
+    },
+    "lateral-raise": {
+      "name": "Lateral raise",
+      "gear": "Dumbbells",
+      "main": [
+        "side-delt"
+      ],
+      "helps": [
+        "traps"
+      ],
+      "how": [
+        "Stand with a dumbbell at each side.",
+        "Lift your arms out until level with your shoulders.",
+        "Lower slowly."
+      ],
+      "cue": "Lead with your elbows and use a light weight.",
+      "mistake": "Shrugging and swinging a weight that is too heavy."
+    },
+    "cable-lateral-raise": {
+      "name": "Cable lateral raise",
+      "gear": "Cable station",
+      "main": [
+        "side-delt"
+      ],
+      "helps": [
+        "traps"
+      ],
+      "how": [
+        "Stand side-on to a low cable, far hand on handle.",
+        "Lift your arm out to shoulder height.",
+        "Lower slowly across your body."
+      ],
+      "cue": "Keep your body still.",
+      "mistake": "Leaning away and jerking the handle up."
+    },
+    "machine-shoulder-press": {
+      "name": "Machine shoulder press",
+      "gear": "Shoulder press machine",
+      "main": [
+        "front-delt",
+        "side-delt"
+      ],
+      "helps": [
+        "triceps"
+      ],
+      "how": [
+        "Set the seat so the handles start near shoulder height.",
+        "Press up until your arms are nearly straight.",
+        "Lower slowly."
+      ],
+      "cue": "Keep your back against the pad.",
+      "mistake": "Lifting your hips off the seat."
+    },
+    "reverse-fly": {
+      "name": "Reverse fly",
+      "gear": "Dumbbells",
+      "main": [
+        "rear-delt"
+      ],
+      "helps": [
+        "upper-back"
+      ],
+      "how": [
+        "Bend forward from your hips with a flat back.",
+        "Lift your arms out to the sides.",
+        "Lower slowly."
+      ],
+      "cue": "Use light weights and move your arms, not your back.",
+      "mistake": "Bouncing your upper body to swing the weights."
+    },
+    "face-pull": {
+      "name": "Face pull",
+      "gear": "Cable station with rope",
+      "main": [
+        "rear-delt",
+        "upper-back"
+      ],
+      "helps": [
+        "traps"
+      ],
+      "how": [
+        "Set the rope at face height and step back.",
+        "Pull toward your face, elbows high and wide.",
+        "Return slowly."
+      ],
+      "cue": "Finish with your hands beside your ears.",
+      "mistake": "Using so much weight that you lean back."
+    },
+    "seated-cable-row": {
+      "name": "Seated cable row",
+      "gear": "Cable row machine",
+      "main": [
+        "upper-back",
+        "lats"
+      ],
+      "helps": [
+        "biceps",
+        "rear-delt"
+      ],
+      "how": [
+        "Sit tall with your knees slightly bent.",
+        "Pull the handle to your lower ribs.",
+        "Reach forward again slowly."
+      ],
+      "cue": "Draw your elbows back past your sides.",
+      "mistake": "Rocking your whole body back and forth."
+    },
+    "barbell-row": {
+      "name": "Barbell row",
+      "gear": "Barbell",
+      "main": [
+        "upper-back",
+        "lats"
+      ],
+      "helps": [
+        "biceps",
+        "rear-delt",
+        "lower-back",
+        "traps"
+      ],
+      "how": [
+        "Bend forward from your hips with a flat back.",
+        "Pull the bar toward your stomach.",
+        "Lower it until your arms are straight."
+      ],
+      "cue": "Keep your back angle the same every time you pull.",
+      "mistake": "Standing up and swinging to move the bar."
+    },
+    "dumbbell-row": {
+      "name": "One-arm dumbbell row",
+      "gear": "Dumbbell and a bench",
+      "main": [
+        "lats",
+        "upper-back"
+      ],
+      "helps": [
+        "biceps",
+        "rear-delt"
+      ],
+      "how": [
+        "Put one hand and knee on the bench.",
+        "Pull the dumbbell toward your hip.",
+        "Lower until your arm is straight."
+      ],
+      "cue": "Keep your shoulders level.",
+      "mistake": "Twisting your chest open to lift more weight."
+    },
+    "lat-pulldown": {
+      "name": "Lat pulldown",
+      "gear": "Pulldown machine",
+      "main": [
+        "lats"
+      ],
+      "helps": [
+        "biceps",
+        "upper-back",
+        "rear-delt"
+      ],
+      "how": [
+        "Sit with thighs under the pads and grip the bar.",
+        "Pull the bar to your upper chest.",
+        "Let it rise slowly until your arms are straight."
+      ],
+      "cue": "Drive your elbows down toward your sides.",
+      "mistake": "Leaning far back, or pulling the bar behind your neck."
+    },
+    "pull-up": {
+      "name": "Pull-up",
+      "gear": "Pull-up bar",
+      "main": [
+        "lats"
+      ],
+      "helps": [
+        "biceps",
+        "upper-back",
+        "forearms"
+      ],
+      "how": [
+        "Hang from the bar with straight arms.",
+        "Pull until your chin clears the bar.",
+        "Lower all the way slowly."
+      ],
+      "cue": "Start each pull by drawing your shoulders down.",
+      "mistake": "Kicking your legs to get over the bar."
+    },
+    "straight-arm-pulldown": {
+      "name": "Straight-arm pulldown",
+      "gear": "Cable station",
+      "main": [
+        "lats"
+      ],
+      "helps": [
+        "triceps",
+        "abs"
+      ],
+      "how": [
+        "Face a high cable and hold the bar.",
+        "Sweep straight arms down to your thighs.",
+        "Raise them slowly."
+      ],
+      "cue": "Keep your arms nearly straight.",
+      "mistake": "Bending your elbows and turning it into a pushdown."
+    },
+    "dumbbell-curl": {
+      "name": "Dumbbell curl",
+      "gear": "Dumbbells",
+      "main": [
+        "biceps"
+      ],
+      "helps": [
+        "forearms"
+      ],
+      "how": [
+        "Stand with a dumbbell in each hand, palms facing your thighs.",
+        "Bend your elbows, turning your palms up as you lift.",
+        "Lower slowly until your arms are straight."
+      ],
+      "cue": "Keep your elbows by your sides.",
+      "mistake": "Swinging your back to throw the weights up."
+    },
+    "hammer-curl": {
+      "name": "Hammer curl",
+      "gear": "Dumbbells",
+      "main": [
+        "biceps",
+        "forearms"
+      ],
+      "helps": [],
+      "how": [
+        "Hold dumbbells with your palms facing each other.",
+        "Bend your elbows without turning your wrists.",
+        "Lower slowly."
+      ],
+      "cue": "Keep your thumbs on top.",
+      "mistake": "Letting your elbows drift forward."
+    },
+    "barbell-curl": {
+      "name": "Barbell curl",
+      "gear": "Barbell",
+      "main": [
+        "biceps"
+      ],
+      "helps": [
+        "forearms"
+      ],
+      "how": [
+        "Hold the bar with palms facing up.",
+        "Curl it toward your shoulders.",
+        "Lower until your arms are straight."
+      ],
+      "cue": "Only your elbows should move much.",
+      "mistake": "Leaning back to get the bar up."
+    },
+    "wrist-curl": {
+      "name": "Wrist curl",
+      "gear": "Light dumbbell",
+      "main": [
+        "forearms"
+      ],
+      "helps": [],
+      "how": [
+        "Rest your forearm on your thigh, palm up.",
+        "Curl your wrist upward.",
+        "Lower slowly."
+      ],
+      "cue": "Move only the wrist.",
+      "mistake": "Using a weight so heavy your arm lifts."
+    },
+    "reverse-wrist-curl": {
+      "name": "Reverse wrist curl",
+      "gear": "Light dumbbell",
+      "main": [
+        "forearms"
+      ],
+      "helps": [],
+      "how": [
+        "Rest your forearm on your thigh, palm down.",
+        "Lift the back of your hand upward.",
+        "Lower slowly."
+      ],
+      "cue": "Go light and smooth.",
+      "mistake": "Jerking the weight up."
+    },
+    "farmer-carry": {
+      "name": "Farmer carry",
+      "gear": "Two heavy dumbbells",
+      "main": [
+        "forearms",
+        "traps"
+      ],
+      "helps": [
+        "abs",
+        "obliques"
+      ],
+      "how": [
+        "Pick up a weight in each hand.",
+        "Stand tall and walk with small, steady steps.",
+        "Set them down by bending your knees."
+      ],
+      "cue": "Keep your shoulders back and grip firmly.",
+      "mistake": "Slouching or rushing as you tire.",
+      "note": "Only the walk is shown."
+    },
+    "dead-hang": {
+      "name": "Dead hang",
+      "gear": "Pull-up bar",
+      "main": [
+        "forearms"
+      ],
+      "helps": [
+        "lats"
+      ],
+      "how": [
+        "Grip the bar with both hands.",
+        "Lift your feet and hang with straight arms.",
+        "Keep breathing, and step down before your grip gives out."
+      ],
+      "cue": "Stay still and breathe.",
+      "mistake": "Dropping off suddenly from a high bar."
+    },
+    "plank": {
+      "name": "Plank",
+      "gear": "No equipment",
+      "main": [
+        "abs"
+      ],
+      "helps": [
+        "obliques",
+        "glutes"
+      ],
+      "how": [
+        "Rest on your forearms and toes.",
+        "Make a straight line from head to heels.",
+        "Hold while breathing steadily."
+      ],
+      "cue": "Squeeze your stomach and bottom.",
+      "mistake": "Letting your lower back sag."
+    },
+    "dead-bug": {
+      "name": "Dead bug",
+      "gear": "No equipment",
+      "main": [
+        "abs"
+      ],
+      "helps": [
+        "obliques"
+      ],
+      "how": [
+        "Lie on your back, arms up, knees bent above hips.",
+        "Stretch out one arm and the opposite leg.",
+        "Return and switch sides."
+      ],
+      "cue": "Keep your lower back gently on the floor.",
+      "mistake": "Moving so fast that your back lifts."
+    },
+    "reverse-crunch": {
+      "name": "Reverse crunch",
+      "gear": "No equipment",
+      "main": [
+        "abs"
+      ],
+      "helps": [
+        "obliques"
+      ],
+      "how": [
+        "Lie on your back with knees bent in the air.",
+        "Curl your hips gently off the floor.",
+        "Lower slowly."
+      ],
+      "cue": "Curl with your stomach, not a leg swing.",
+      "mistake": "Kicking your legs to make momentum."
+    },
+    "hanging-knee-raise": {
+      "name": "Hanging knee raise",
+      "gear": "Pull-up bar",
+      "main": [
+        "abs"
+      ],
+      "helps": [
+        "forearms",
+        "obliques"
+      ],
+      "how": [
+        "Hang from the bar with straight arms.",
+        "Bring your knees up toward your chest.",
+        "Lower slowly without swinging."
+      ],
+      "cue": "Tilt your hips up at the top.",
+      "mistake": "Swinging from rep to rep."
+    },
+    "side-plank": {
+      "name": "Side plank",
+      "gear": "No equipment",
+      "main": [
+        "obliques"
+      ],
+      "helps": [
+        "abs",
+        "glutes"
+      ],
+      "how": [
+        "Lie on your side, elbow under your shoulder.",
+        "Lift your hips into a straight line.",
+        "Hold, then switch sides."
+      ],
+      "cue": "Keep your hips high and stacked.",
+      "mistake": "Letting your hips drop or roll.",
+      "note": "One side is shown."
+    },
+    "cable-woodchop": {
+      "name": "Cable woodchop",
+      "gear": "Cable station",
+      "main": [
+        "obliques"
+      ],
+      "helps": [
+        "abs"
+      ],
+      "how": [
+        "Stand side-on and hold the handle with both hands.",
+        "Pull it across your body in a diagonal line.",
+        "Return slowly, then switch sides."
+      ],
+      "cue": "Turn your hips and chest together.",
+      "mistake": "Yanking with your arms only.",
+      "note": "One side is shown."
+    },
+    "pallof-press": {
+      "name": "Pallof press",
+      "gear": "Cable or band",
+      "main": [
+        "obliques"
+      ],
+      "helps": [
+        "abs"
+      ],
+      "how": [
+        "Stand side-on, holding the handle at your chest.",
+        "Press it straight out and hold briefly.",
+        "Bring it back and repeat on both sides."
+      ],
+      "cue": "Do not let the cable turn you.",
+      "mistake": "Standing so close that there is no pull.",
+      "note": "One side is shown."
+    },
+    "suitcase-carry": {
+      "name": "Suitcase carry",
+      "gear": "One dumbbell",
+      "main": [
+        "obliques"
+      ],
+      "helps": [
+        "forearms",
+        "traps",
+        "abs"
+      ],
+      "how": [
+        "Hold one weight at your side.",
+        "Walk tall without leaning.",
+        "Swap hands and walk back."
+      ],
+      "cue": "Stay upright, as if the weight were not there.",
+      "mistake": "Leaning away from or toward the weight.",
+      "note": "One side is shown."
+    },
+    "shrug": {
+      "name": "Shrug",
+      "gear": "Dumbbells",
+      "main": [
+        "traps"
+      ],
+      "helps": [
+        "forearms"
+      ],
+      "how": [
+        "Stand with a weight at each side.",
+        "Lift your shoulders straight up toward your ears.",
+        "Lower slowly."
+      ],
+      "cue": "Go straight up and down.",
+      "mistake": "Rolling your shoulders in circles."
+    },
+    "deadlift": {
+      "name": "Deadlift",
+      "gear": "Barbell",
+      "main": [
+        "glutes",
+        "hamstrings",
+        "lower-back"
+      ],
+      "helps": [
+        "traps",
+        "forearms",
+        "quads",
+        "upper-back"
+      ],
+      "how": [
+        "Stand with the bar over the middle of your feet.",
+        "Hinge (bend at the hips), grip, and flatten your back.",
+        "Push the floor away and stand tall."
+      ],
+      "cue": "Keep the bar close to your legs.",
+      "mistake": "Letting your hips shoot up before the bar moves."
+    },
+    "romanian-deadlift": {
+      "name": "Romanian deadlift",
+      "gear": "Barbell or dumbbells",
+      "main": [
+        "hamstrings",
+        "glutes"
+      ],
+      "helps": [
+        "lower-back",
+        "forearms"
+      ],
+      "how": [
+        "Stand holding the weight, knees slightly bent.",
+        "Push your hips back, sliding the weight down your thighs.",
+        "Stand by driving your hips forward."
+      ],
+      "cue": "Move your hips back, not your knees down.",
+      "mistake": "Rounding your back to reach lower."
+    },
+    "back-extension": {
+      "name": "Back extension",
+      "gear": "Back extension bench",
+      "main": [
+        "lower-back"
+      ],
+      "helps": [
+        "glutes",
+        "hamstrings"
+      ],
+      "how": [
+        "Set the pad just below your hips.",
+        "Lower your upper body with a flat back.",
+        "Raise until your body is straight."
+      ],
+      "cue": "Stop when you are in a straight line.",
+      "mistake": "Arching far past straight at the top."
+    },
+    "bird-dog": {
+      "name": "Bird dog",
+      "gear": "No equipment",
+      "main": [
+        "lower-back"
+      ],
+      "helps": [
+        "glutes",
+        "abs"
+      ],
+      "how": [
+        "Start on your hands and knees.",
+        "Reach one arm and the opposite leg out.",
+        "Hold briefly, return, and switch."
+      ],
+      "cue": "Keep your hips level.",
+      "mistake": "Arching your back to lift the leg higher."
+    },
+    "hip-thrust": {
+      "name": "Hip thrust",
+      "gear": "Bench and barbell",
+      "main": [
+        "glutes"
+      ],
+      "helps": [
+        "hamstrings"
+      ],
+      "how": [
+        "Rest your upper back on a bench, bar over hips.",
+        "Push through your feet and lift your hips.",
+        "Squeeze at the top, then lower."
+      ],
+      "cue": "Finish with your body level from shoulders to knees.",
+      "mistake": "Arching your lower back to get higher."
+    },
+    "bodyweight-squat": {
+      "name": "Bodyweight squat",
+      "gear": "No equipment",
+      "main": [
+        "quads",
+        "glutes"
+      ],
+      "helps": [
+        "adductors"
+      ],
+      "how": [
+        "Stand with feet about shoulder width apart.",
+        "Sit your hips down and back.",
+        "Push through your whole foot to stand."
+      ],
+      "cue": "Let your knees follow the direction of your toes.",
+      "mistake": "Heels lifting or knees caving inward."
+    },
+    "back-squat": {
+      "name": "Back squat",
+      "gear": "Barbell and rack",
+      "main": [
+        "quads",
+        "glutes"
+      ],
+      "helps": [
+        "adductors",
+        "lower-back"
+      ],
+      "how": [
+        "Rest the bar across your upper back.",
+        "Squat down as deep as you can control.",
+        "Stand up through your whole foot."
+      ],
+      "cue": "Brace (tighten) your stomach before each rep.",
+      "mistake": "Letting your knees cave inward."
+    },
+    "forward-lunge": {
+      "name": "Forward lunge",
+      "gear": "No equipment or dumbbells",
+      "main": [
+        "quads",
+        "glutes"
+      ],
+      "helps": [
+        "hamstrings",
+        "adductors"
+      ],
+      "how": [
+        "Take a long step forward.",
+        "Lower until both knees are bent.",
+        "Push back to your starting spot."
+      ],
+      "cue": "Keep your front foot flat.",
+      "mistake": "Letting the front knee wobble inward."
+    },
+    "leg-extension": {
+      "name": "Leg extension",
+      "gear": "Leg extension machine",
+      "main": [
+        "quads"
+      ],
+      "helps": [],
+      "how": [
+        "Sit with the pad on your lower shins.",
+        "Straighten your knees.",
+        "Lower slowly."
+      ],
+      "cue": "Line your knees up with the machine's pivot.",
+      "mistake": "Kicking the weight up and letting it crash down."
+    },
+    "jump-squat": {
+      "name": "Jump squat",
+      "gear": "No equipment",
+      "main": [
+        "quads",
+        "glutes"
+      ],
+      "helps": [
+        "calves"
+      ],
+      "how": [
+        "Dip into a shallow squat.",
+        "Jump straight up.",
+        "Land softly with bent knees."
+      ],
+      "cue": "Quiet landings matter more than height.",
+      "mistake": "Landing stiff, or with knees caving inward."
+    },
+    "side-lying-leg-raise": {
+      "name": "Side-lying leg raise",
+      "gear": "No equipment",
+      "main": [
+        "glutes"
+      ],
+      "helps": [],
+      "how": [
+        "Lie on your side with legs straight.",
+        "Lift your top leg toward the ceiling.",
+        "Lower slowly."
+      ],
+      "cue": "Keep your toes facing forward.",
+      "mistake": "Rolling your hips backward to lift higher."
+    },
+    "copenhagen-plank": {
+      "name": "Copenhagen plank",
+      "gear": "Bench",
+      "main": [
+        "adductors"
+      ],
+      "helps": [
+        "obliques",
+        "abs"
+      ],
+      "how": [
+        "Lie on your side, top knee resting on bench.",
+        "Lift your hips so your body is straight.",
+        "Hold briefly, lower, then switch sides."
+      ],
+      "cue": "Start easy with the knee, not the foot, supported.",
+      "mistake": "Trying the hardest version first.",
+      "note": "One side is shown."
+    },
+    "lateral-lunge": {
+      "name": "Side lunge",
+      "gear": "No equipment or dumbbells",
+      "main": [
+        "adductors",
+        "glutes"
+      ],
+      "helps": [
+        "quads"
+      ],
+      "how": [
+        "Take a wide step to one side.",
+        "Sit into that hip, other leg straight.",
+        "Push back to the middle."
+      ],
+      "cue": "Keep both feet flat.",
+      "mistake": "Letting the bent knee cave inward."
+    },
+    "adduction-machine": {
+      "name": "Inner thigh machine",
+      "gear": "Hip adduction machine",
+      "main": [
+        "adductors"
+      ],
+      "helps": [],
+      "how": [
+        "Sit with the pads inside your knees.",
+        "Squeeze your legs together.",
+        "Open again slowly."
+      ],
+      "cue": "Choose a range that feels comfortable.",
+      "mistake": "Letting the weight yank your legs apart."
+    },
+    "seated-leg-curl": {
+      "name": "Seated leg curl",
+      "gear": "Leg curl machine",
+      "main": [
+        "hamstrings"
+      ],
+      "helps": [
+        "calves"
+      ],
+      "how": [
+        "Sit with the pad behind your lower legs.",
+        "Bend your knees to pull the pad down.",
+        "Return slowly."
+      ],
+      "cue": "Stay firmly in the seat.",
+      "mistake": "Letting the weight snap back."
+    },
+    "nordic-curl": {
+      "name": "Nordic curl",
+      "gear": "Partner or anchored pad",
+      "main": [
+        "hamstrings"
+      ],
+      "helps": [
+        "glutes",
+        "calves"
+      ],
+      "how": [
+        "Kneel with your ankles held firmly.",
+        "Lower your body forward as slowly as you can.",
+        "Catch yourself with your hands, then push back."
+      ],
+      "cue": "Keep a straight line from knees to head.",
+      "mistake": "Bending at the hips. It is very hard, so start small."
+    },
+    "calf-raise": {
+      "name": "Standing calf raise",
+      "gear": "A step",
+      "main": [
+        "calves"
+      ],
+      "helps": [],
+      "how": [
+        "Stand on a step with the balls of your feet, heels off the edge.",
+        "Rise as high as you can.",
+        "Lower your heels slowly."
+      ],
+      "cue": "Pause at the top and bottom.",
+      "mistake": "Bouncing through short, quick reps."
+    },
+    "seated-calf-raise": {
+      "name": "Seated calf raise",
+      "gear": "Seated calf machine",
+      "main": [
+        "calves"
+      ],
+      "helps": [],
+      "how": [
+        "Sit with the pad on your lower thighs.",
+        "Lift your heels high.",
+        "Lower them slowly."
+      ],
+      "cue": "Use the full up and down.",
+      "mistake": "Making tiny bounces."
+    },
+    "pogo-hop": {
+      "name": "Pogo hops",
+      "gear": "No equipment",
+      "main": [
+        "calves"
+      ],
+      "helps": [
+        "quads",
+        "shins"
+      ],
+      "how": [
+        "Stand tall with knees only slightly bent.",
+        "Hop quickly on the balls of your feet.",
+        "Do a short set, then rest."
+      ],
+      "cue": "Stay springy and light.",
+      "mistake": "Sinking deep into each landing."
+    },
+    "tibialis-raise": {
+      "name": "Tibialis raise",
+      "gear": "Wall",
+      "main": [
+        "shins"
+      ],
+      "helps": [],
+      "how": [
+        "Lean your back on a wall, feet slightly forward.",
+        "Lift your toes toward your shins.",
+        "Lower slowly."
+      ],
+      "cue": "Keep your knees straight and heels down.",
+      "mistake": "Rushing and barely lifting the toes."
+    },
+    "heel-walk": {
+      "name": "Heel walk",
+      "gear": "No equipment",
+      "main": [
+        "shins"
+      ],
+      "helps": [],
+      "how": [
+        "Lift your toes off the floor.",
+        "Walk on your heels with small steps.",
+        "Rest when your toes start to drop."
+      ],
+      "cue": "Keep your toes up the whole way.",
+      "mistake": "Sticking your bottom out to balance."
+    },
+    "band-ankle-pull": {
+      "name": "Band ankle pull",
+      "gear": "Resistance band",
+      "main": [
+        "shins"
+      ],
+      "helps": [],
+      "how": [
+        "Sit with a band looped over your foot.",
+        "Anchor it ahead, then pull your toes toward you.",
+        "Return slowly."
+      ],
+      "cue": "Move only your ankle.",
+      "mistake": "Turning the whole leg to help."
+    },
+    "seated-toe-raise": {
+      "name": "Seated toe raise",
+      "gear": "Chair",
+      "main": [
+        "shins"
+      ],
+      "helps": [],
+      "how": [
+        "Sit with your feet flat on the floor.",
+        "Lift your toes, keeping your heels down.",
+        "Lower slowly."
+      ],
+      "cue": "Lift as high as you comfortably can.",
+      "mistake": "Letting your heels come up too."
+    },
+    "chin-tuck": {
+      "name": "Chin tuck",
+      "gear": "No equipment",
+      "main": [
+        "neck"
+      ],
+      "helps": [],
+      "how": [
+        "Sit tall and look straight ahead.",
+        "Slide your chin straight back, like a double chin.",
+        "Hold briefly and relax."
+      ],
+      "cue": "Keep your eyes level.",
+      "mistake": "Tipping your head down instead of sliding back."
+    },
+    "neck-press-front": {
+      "name": "Front neck press",
+      "gear": "Your own hand",
+      "main": [
+        "neck"
+      ],
+      "helps": [],
+      "how": [
+        "Put your palm on your forehead.",
+        "Press your head gently into your hand without moving.",
+        "Hold a few seconds, then relax."
+      ],
+      "cue": "Build up pressure slowly.",
+      "mistake": "Forcing it. Go gently and stop if you feel pain or tingling."
+    },
+    "neck-press-back": {
+      "name": "Back neck press",
+      "gear": "Your own hands",
+      "main": [
+        "neck"
+      ],
+      "helps": [
+        "traps"
+      ],
+      "how": [
+        "Clasp your hands behind your head.",
+        "Press your head gently back without moving it.",
+        "Hold a few seconds, then relax."
+      ],
+      "cue": "Keep your chin level.",
+      "mistake": "Forcing it. Go gently and stop if you feel pain or tingling."
+    },
+    "neck-press-side": {
+      "name": "Side neck press",
+      "gear": "Your own hand",
+      "main": [
+        "neck"
+      ],
+      "helps": [],
+      "how": [
+        "Put your palm on the side of your head.",
+        "Press into your hand without letting your head move.",
+        "Hold, then switch sides."
+      ],
+      "cue": "Keep your shoulders relaxed.",
+      "mistake": "Forcing it. Go gently and stop if you feel pain or tingling."
+    }
+  },
+  "sports": {
+    "badminton": {
+      "name": "Badminton",
+      "moment": "Overhead clear"
+    },
+    "basketball": {
+      "name": "Basketball",
+      "moment": "Jump shot"
+    },
+    "football": {
+      "name": "Soccer",
+      "moment": "Instep kick"
+    },
+    "gridiron": {
+      "name": "American football",
+      "moment": "Run into contact"
+    },
+    "tennis": {
+      "name": "Tennis",
+      "moment": "Serve"
+    },
+    "swimming": {
+      "name": "Swimming",
+      "moment": "Front crawl"
+    },
+    "running": {
+      "name": "Running",
+      "moment": "Push-off stride"
+    },
+    "volleyball": {
+      "name": "Volleyball",
+      "moment": "Spike"
+    },
+    "climbing": {
+      "name": "Climbing",
+      "moment": "Pulling on a high hold"
+    },
+    "rowing": {
+      "name": "Rowing",
+      "moment": "Finish of the stroke"
+    },
+    "golf": {
+      "name": "Golf",
+      "moment": "Full swing"
+    },
+    "ice-hockey": {
+      "name": "Ice hockey",
+      "moment": "Skating stride"
+    },
+    "rugby": {
+      "name": "Rugby",
+      "moment": "Ball carry and hand-off"
+    },
+    "wrestling": {
+      "name": "Wrestling",
+      "moment": "Low stance and hand fight"
+    },
+    "baseball": {
+      "name": "Baseball",
+      "moment": "Batting swing"
+    },
+    "boxing": {
+      "name": "Boxing",
+      "moment": "Jab and cross"
+    },
+    "martial-arts": {
+      "name": "Martial arts",
+      "moment": "Four kicks in a row"
+    }
+  },
+  "links": [
+    {
+      "muscle": "chest",
+      "sport": "tennis",
+      "why": "The chest is among the busiest muscles during serves and forehands.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Tennis stroke shoulder EMG study, PMID 3189681, https://pubmed.ncbi.nlm.nih.gov/3189681/"
+    },
+    {
+      "muscle": "chest",
+      "sport": "badminton",
+      "why": "The chest helps swing and turn the arm as the racket meets the shuttle.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Badminton smash muscle study of 20 elite players, PMID 40529409, https://pubmed.ncbi.nlm.nih.gov/40529409/"
+    },
+    {
+      "muscle": "front-delt",
+      "sport": "badminton",
+      "why": "The front shoulder helps drive the arm forward through the smash.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Badminton smash muscle study of 20 elite players, PMID 40529409, https://pubmed.ncbi.nlm.nih.gov/40529409/"
+    },
+    {
+      "muscle": "front-delt",
+      "sport": "basketball",
+      "why": "In skilled jump shooters, the front shoulder worked at about 40% of its maximum.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Jump shot EMG study, 24 players, PMID 42806981, https://pubmed.ncbi.nlm.nih.gov/42806981/"
+    },
+    {
+      "muscle": "side-delt",
+      "sport": "tennis",
+      "why": "The side and rear of the shoulder stay active through most volley phases.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Tennis volley EMG study, PMID 10378912, https://pubmed.ncbi.nlm.nih.gov/10378912/",
+      "shown": false
+    },
+    {
+      "muscle": "rear-delt",
+      "sport": "tennis",
+      "why": "The rear shoulder switches on about 0.16 seconds before the racket meets the ball.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Tennis serve shoulder muscle study, 16 players, PMID 17957010, https://pubmed.ncbi.nlm.nih.gov/17957010/"
+    },
+    {
+      "muscle": "rear-delt",
+      "sport": "badminton",
+      "why": "Muscles at the back of the shoulder help slow the arm after the smash.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Badminton smash muscle study of 20 elite players, PMID 40529409, https://pubmed.ncbi.nlm.nih.gov/40529409/"
+    },
+    {
+      "muscle": "biceps",
+      "sport": "climbing",
+      "why": "Tiring the elbow benders first cut how far climbers got up a steep overhang.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Overhang pre-fatigue climbing study, 11 climbers, PMID 25574609, https://pubmed.ncbi.nlm.nih.gov/25574609/"
+    },
+    {
+      "muscle": "biceps",
+      "sport": "rowing",
+      "why": "The biceps help finish each pull, and work harder at race effort.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Ergometer rowing EMG study, PMID 21747297, https://pubmed.ncbi.nlm.nih.gov/21747297/"
+    },
+    {
+      "muscle": "triceps",
+      "sport": "badminton",
+      "why": "The triceps help straighten the elbow to speed the racket through the smash.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Badminton smash muscle study of 20 elite players, PMID 40529409, https://pubmed.ncbi.nlm.nih.gov/40529409/"
+    },
+    {
+      "muscle": "triceps",
+      "sport": "basketball",
+      "why": "In skilled jump shooters, the triceps worked at about 35 to 40% of their maximum.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Jump shot EMG study, 24 players, PMID 42806981, https://pubmed.ncbi.nlm.nih.gov/42806981/"
+    },
+    {
+      "muscle": "forearms",
+      "sport": "climbing",
+      "why": "Forearm strength and staying power are key traits of strong climbers.",
+      "kind": "uses",
+      "strength": "strong",
+      "source": "Climbing performance systematic review, PMID 31193395, https://pubmed.ncbi.nlm.nih.gov/31193395/"
+    },
+    {
+      "muscle": "forearms",
+      "sport": "tennis",
+      "why": "The forearm firms the wrist and grip just before the racket hits the ball.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Tennis volley EMG study, PMID 10378912, https://pubmed.ncbi.nlm.nih.gov/10378912/",
+      "shown": false
+    },
+    {
+      "muscle": "forearms",
+      "sport": "badminton",
+      "why": "Advanced players tense forearm and deep stomach muscles together at smash impact.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Badminton smash muscle study, PMID 30008803, https://pubmed.ncbi.nlm.nih.gov/30008803/"
+    },
+    {
+      "muscle": "abs",
+      "sport": "golf",
+      "why": "The front stomach muscles take part in the golf swing.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Pro golfer trunk EMG study, 13 players, PMID 8827315, https://pubmed.ncbi.nlm.nih.gov/8827315/",
+      "shown": false
+    },
+    {
+      "muscle": "abs",
+      "sport": "tennis",
+      "why": "The stomach and lower back work together during parts of the serve.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Tennis serve trunk muscle study, 5 players, PMID 14723400, https://pubmed.ncbi.nlm.nih.gov/14723400/"
+    },
+    {
+      "muscle": "obliques",
+      "sport": "golf",
+      "why": "The side stomach muscles stay busy from the downswing to the finish.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Golf trunk EMG study, PMID 8346752, https://pubmed.ncbi.nlm.nih.gov/8346752/"
+    },
+    {
+      "muscle": "obliques",
+      "sport": "badminton",
+      "why": "The side stomach muscle helps side-bend the body to reach the shuttle higher.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Badminton smash muscle study, PMID 30008803, https://pubmed.ncbi.nlm.nih.gov/30008803/"
+    },
+    {
+      "muscle": "obliques",
+      "sport": "tennis",
+      "why": "The side stomach muscles work with the lower back during parts of the serve.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Tennis serve trunk muscle study, 5 players, PMID 14723400, https://pubmed.ncbi.nlm.nih.gov/14723400/"
+    },
+    {
+      "muscle": "lats",
+      "sport": "climbing",
+      "why": "In held climbing positions, the lats worked harder as the wall angle grew.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Climbing wall angle EMG study, 13 non-climbers, PMID 24963738, https://pubmed.ncbi.nlm.nih.gov/24963738/"
+    },
+    {
+      "muscle": "lats",
+      "sport": "rowing",
+      "why": "The lats help finish each stroke, and work harder at race effort.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Ergometer rowing EMG study, PMID 21747297, https://pubmed.ncbi.nlm.nih.gov/21747297/"
+    },
+    {
+      "muscle": "traps",
+      "sport": "badminton",
+      "why": "The traps help steady the shoulder blade as the smash begins.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Badminton smash muscle study of 20 elite players, PMID 40529409, https://pubmed.ncbi.nlm.nih.gov/40529409/"
+    },
+    {
+      "muscle": "traps",
+      "sport": "golf",
+      "why": "The traps work to control the shoulder blades during the swing.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Upper-body sports EMG review, PMID 19530752, https://pubmed.ncbi.nlm.nih.gov/19530752/"
+    },
+    {
+      "muscle": "upper-back",
+      "sport": "golf",
+      "why": "The muscles that steady the shoulder blades work hard during the swing.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Upper-body sports EMG review, PMID 19530752, https://pubmed.ncbi.nlm.nih.gov/19530752/"
+    },
+    {
+      "muscle": "lower-back",
+      "sport": "rowing",
+      "why": "The lower back muscles work to support the trunk during each stroke.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Rowing trunk EMG study, PMID 37293422, https://pubmed.ncbi.nlm.nih.gov/37293422/"
+    },
+    {
+      "muscle": "lower-back",
+      "sport": "tennis",
+      "why": "The lower back works with the stomach muscles during parts of the serve.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Tennis serve trunk muscle study, 5 players, PMID 14723400, https://pubmed.ncbi.nlm.nih.gov/14723400/"
+    },
+    {
+      "muscle": "lower-back",
+      "sport": "golf",
+      "why": "Back muscles stay active from the downswing to the finish.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Golf trunk EMG study, PMID 8346752, https://pubmed.ncbi.nlm.nih.gov/8346752/"
+    },
+    {
+      "muscle": "lats",
+      "sport": "golf",
+      "why": "The lats work as the club starts forward.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Golf shoulder EMG study, PMID 2343980, https://pubmed.ncbi.nlm.nih.gov/2343980/"
+    },
+    {
+      "muscle": "chest",
+      "sport": "golf",
+      "why": "The chest works mainly as the club speeds up toward the ball.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Golf shoulder EMG study, PMID 2343980, https://pubmed.ncbi.nlm.nih.gov/2343980/"
+    },
+    {
+      "muscle": "hamstrings",
+      "sport": "golf",
+      "why": "The front-leg hamstrings hold the knee bent as the hips turn.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Golf hip and knee EMG study, 16 golfers, PMID 7670971, https://pubmed.ncbi.nlm.nih.gov/7670971/"
+    },
+    {
+      "muscle": "glutes",
+      "sport": "running",
+      "why": "The glutes matter more as running gets close to a sprint.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Running speed review, PMID 25103134, https://pubmed.ncbi.nlm.nih.gov/25103134/"
+    },
+    {
+      "muscle": "glutes",
+      "sport": "football",
+      "why": "The glutes work differently in the kicking leg and the standing leg.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Soccer kick EMG study, PMID 17549955, https://pubmed.ncbi.nlm.nih.gov/17549955/"
+    },
+    {
+      "muscle": "quads",
+      "sport": "football",
+      "why": "Straightening the knee helps whip the foot into the ball.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Soccer kick biomechanics review, PMID 24149324, https://pubmed.ncbi.nlm.nih.gov/24149324/"
+    },
+    {
+      "muscle": "adductors",
+      "sport": "ice-hockey",
+      "why": "The inner thigh works longer and harder as skating gets faster.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Skating EMG study, PMID 19891199, https://pubmed.ncbi.nlm.nih.gov/19891199/"
+    },
+    {
+      "muscle": "hamstrings",
+      "sport": "running",
+      "why": "Hamstrings help swing the legs faster near sprint speed.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Running muscle modelling study, PMID 22573774, https://pubmed.ncbi.nlm.nih.gov/22573774/"
+    },
+    {
+      "muscle": "calves",
+      "sport": "running",
+      "why": "The calves do much of the support work at slow and medium speeds.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Running muscle modelling study, PMID 22573774, https://pubmed.ncbi.nlm.nih.gov/22573774/"
+    },
+    {
+      "muscle": "calves",
+      "sport": "basketball",
+      "why": "Experienced shooters lean more on a calf muscle in jump shots.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Basketball jump shot muscle study, PMID 40537110, https://pubmed.ncbi.nlm.nih.gov/40537110/"
+    },
+    {
+      "muscle": "quads",
+      "sport": "basketball",
+      "why": "In elite jump shots, the outer front thigh was the busiest muscle measured.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Jump shot EMG study, 24 players, PMID 42806981, https://pubmed.ncbi.nlm.nih.gov/42806981/"
+    },
+    {
+      "muscle": "shins",
+      "sport": "running",
+      "why": "The shin muscle's work changes with whether the heel or forefoot lands first.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Foot strike EMG study, PMID 34069061, https://pubmed.ncbi.nlm.nih.gov/34069061/"
+    },
+    {
+      "muscle": "quads",
+      "sport": "running",
+      "why": "The front thighs do much of the braking and support as each foot lands.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Running muscle simulation study, PMID 20691972, https://pubmed.ncbi.nlm.nih.gov/20691972/"
+    },
+    {
+      "muscle": "shins",
+      "sport": "football",
+      "why": "The shin muscle works differently between two common kicking styles.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Soccer kick EMG study, PMID 17549955, https://pubmed.ncbi.nlm.nih.gov/17549955/"
+    },
+    {
+      "muscle": "neck",
+      "sport": "wrestling",
+      "why": "Elite wrestlers have much stronger necks than people who do not wrestle.",
+      "kind": "strength",
+      "strength": "some",
+      "source": "Neck strength study, PMID 14636110, https://pubmed.ncbi.nlm.nih.gov/14636110/"
+    },
+    {
+      "muscle": "neck",
+      "sport": "rugby",
+      "why": "Neck strength is trained and tested in rugby, though injury protection is unproven.",
+      "kind": "strength",
+      "strength": "limited",
+      "source": "Rugby neck strength systematic review, PMID 33554689, https://pubmed.ncbi.nlm.nih.gov/33554689/"
+    },
+    {
+      "muscle": "quads",
+      "sport": "rowing",
+      "why": "The quads work harder as rowers raise the pace.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Rowing muscle activity on water and machine, 10 rowers, PMID 24576175, https://pubmed.ncbi.nlm.nih.gov/24576175/"
+    },
+    {
+      "muscle": "hamstrings",
+      "sport": "rowing",
+      "why": "The hamstrings add power as the legs drive the boat.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Thigh muscles in on-water rowing, 9 rowers, PMID 21110284, https://pubmed.ncbi.nlm.nih.gov/21110284/"
+    },
+    {
+      "muscle": "adductors",
+      "sport": "football",
+      "why": "The inner thigh switches on early as the kicking leg swings.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Inner thigh during a maximal kick, 15 players, PMID 19891200, https://pubmed.ncbi.nlm.nih.gov/19891200/"
+    },
+    {
+      "muscle": "calves",
+      "sport": "football",
+      "why": "The calf works harder in an instep kick than in a side-foot kick.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Soccer kick EMG study, PMID 17549955, https://pubmed.ncbi.nlm.nih.gov/17549955/"
+    },
+    {
+      "muscle": "front-delt",
+      "sport": "tennis",
+      "kind": "uses",
+      "why": "The front shoulder switches on early, about a quarter of a second before contact.",
+      "strength": "some",
+      "source": "Tennis serve shoulder muscle study, 16 players, PMID 17957010, https://pubmed.ncbi.nlm.nih.gov/17957010/"
+    },
+    {
+      "muscle": "traps",
+      "sport": "tennis",
+      "kind": "uses",
+      "why": "The upper traps switch on early in the serve, as the arm draws back.",
+      "strength": "some",
+      "source": "Tennis serve shoulder muscle study, 16 players, PMID 17957010, https://pubmed.ncbi.nlm.nih.gov/17957010/"
+    },
+    {
+      "muscle": "quads",
+      "sport": "tennis",
+      "why": "The back leg's front thigh worked harder in first serves than in second serves.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Tennis serve leg EMG study, 10 players, PMID 37990861, https://pubmed.ncbi.nlm.nih.gov/37990861/"
+    },
+    {
+      "muscle": "quads",
+      "sport": "gridiron",
+      "why": "In rugby players pushing a sled, the front thigh worked harder with more weight.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Rugby sled push EMG study, 9 players, PMID 34833557, https://pubmed.ncbi.nlm.nih.gov/34833557/"
+    },
+    {
+      "muscle": "calves",
+      "sport": "gridiron",
+      "why": "Rugby players' calves worked harder as the sled they pushed got heavier.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Rugby sled push EMG study, 9 players, PMID 34833557, https://pubmed.ncbi.nlm.nih.gov/34833557/"
+    },
+    {
+      "muscle": "traps",
+      "sport": "gridiron",
+      "why": "In rugby tackle drills, the traps on the hit side worked harder.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Rugby tackle drill EMG study, 15 players, PMID 27398838, https://pubmed.ncbi.nlm.nih.gov/27398838/"
+    },
+    {
+      "muscle": "glutes",
+      "sport": "gridiron",
+      "why": "In rugby tackle drills, the glute opposite the hit worked harder.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Rugby tackle drill EMG study, 15 players, PMID 27398838, https://pubmed.ncbi.nlm.nih.gov/27398838/"
+    },
+    {
+      "muscle": "lower-back",
+      "sport": "gridiron",
+      "why": "In rugby tackle drills, the lower back opposite the hit worked harder.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Rugby tackle drill EMG study, 15 players, PMID 27398838, https://pubmed.ncbi.nlm.nih.gov/27398838/"
+    },
+    {
+      "muscle": "neck",
+      "sport": "gridiron",
+      "why": "Young rugby players' neck muscles worked harder holding a head-up tackle position.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Rugby tackle head position EMG study, 28 players, PMID 24259802, https://pubmed.ncbi.nlm.nih.gov/24259802/"
+    },
+    {
+      "muscle": "obliques",
+      "sport": "baseball",
+      "why": "The side stomach muscles work very hard through the swing and follow-through.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Baseball batting EMG study, PMID 8519123, https://pubmed.ncbi.nlm.nih.gov/8519123/"
+    },
+    {
+      "muscle": "lower-back",
+      "sport": "baseball",
+      "why": "The lower back muscles work very hard during the swing.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Baseball batting EMG study, PMID 8519123, https://pubmed.ncbi.nlm.nih.gov/8519123/"
+    },
+    {
+      "muscle": "glutes",
+      "sport": "baseball",
+      "why": "The glutes work hard as the swing starts, then ease off.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Baseball batting EMG study, PMID 8519123, https://pubmed.ncbi.nlm.nih.gov/8519123/"
+    },
+    {
+      "muscle": "hamstrings",
+      "sport": "baseball",
+      "why": "The hamstrings work hard early in the swing.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Baseball batting EMG study, PMID 8519123, https://pubmed.ncbi.nlm.nih.gov/8519123/"
+    },
+    {
+      "muscle": "quads",
+      "sport": "baseball",
+      "why": "The inner front thigh works hard through the swing and follow-through.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Baseball batting EMG study, PMID 8519123, https://pubmed.ncbi.nlm.nih.gov/8519123/"
+    },
+    {
+      "muscle": "calves",
+      "sport": "baseball",
+      "why": "Skilled batters used their calves more strongly than beginners did.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Baseball batting leg EMG study, 20 people, PMID 22744295, https://pubmed.ncbi.nlm.nih.gov/22744295/"
+    },
+    {
+      "muscle": "front-delt",
+      "sport": "volleyball",
+      "why": "The front shoulder raises and places the arm throughout the spike.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Volleyball serve and spike EMG study, 15 players, PMID 9658351, https://pubmed.ncbi.nlm.nih.gov/9658351/"
+    },
+    {
+      "muscle": "chest",
+      "sport": "volleyball",
+      "why": "The chest works hard as the arm swings down to hit.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Volleyball spike shoulder EMG study, 11 players, PMID 32490418, https://pubmed.ncbi.nlm.nih.gov/32490418/"
+    },
+    {
+      "muscle": "quads",
+      "sport": "volleyball",
+      "why": "The front thighs do much of the leg work in the spike jump take-off.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Volleyball spike take-off EMG study, 12 players, PMID 42824565, https://pubmed.ncbi.nlm.nih.gov/42824565/"
+    },
+    {
+      "muscle": "traps",
+      "sport": "volleyball",
+      "why": "The traps work as the arm swings to meet the ball.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Volleyball spike shoulder EMG study, 11 players, PMID 32490418, https://pubmed.ncbi.nlm.nih.gov/32490418/"
+    },
+    {
+      "muscle": "side-delt",
+      "sport": "volleyball",
+      "why": "The side shoulder works harder in spikes and blocks than other volleyball moves.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Youth volleyball EMG study, 8 players, PMID 16607864, https://pubmed.ncbi.nlm.nih.gov/16607864/"
+    },
+    {
+      "muscle": "abs",
+      "sport": "volleyball",
+      "why": "Professional players used their stomach muscles more than novices when spiking.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Jump spike EMG study, 20 players, PMID 38314529, https://pubmed.ncbi.nlm.nih.gov/38314529/"
+    },
+    {
+      "muscle": "calves",
+      "sport": "volleyball",
+      "why": "The calf works in the push off the floor for the spike jump.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Volleyball spike take-off EMG study, 12 players, PMID 42824565, https://pubmed.ncbi.nlm.nih.gov/42824565/"
+    },
+    {
+      "muscle": "lats",
+      "sport": "swimming",
+      "why": "The lats help pull your body forward through the water.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Freestyle shoulder EMG study, PMID 1781492, https://pubmed.ncbi.nlm.nih.gov/1781492/"
+    },
+    {
+      "muscle": "chest",
+      "sport": "swimming",
+      "why": "The chest helps drive your body forward during the underwater pull.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Freestyle shoulder EMG study, PMID 1781492, https://pubmed.ncbi.nlm.nih.gov/1781492/"
+    },
+    {
+      "muscle": "triceps",
+      "sport": "swimming",
+      "why": "The back of the upper arm works mostly while the arm is underwater.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Open-water front crawl EMG study, 9 swimmers, PMID 41150470, https://pubmed.ncbi.nlm.nih.gov/41150470/"
+    },
+    {
+      "muscle": "quads",
+      "sport": "swimming",
+      "why": "The front thighs work mostly as the leg kicks down.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Front crawl 200 m EMG study, 10 swimmers, PMID 22903317, https://pubmed.ncbi.nlm.nih.gov/22903317/"
+    },
+    {
+      "muscle": "front-delt",
+      "sport": "swimming",
+      "why": "The front shoulder helps place the arm as the hand leaves and re-enters the water.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Freestyle shoulder EMG study, PMID 1781492, https://pubmed.ncbi.nlm.nih.gov/1781492/"
+    },
+    {
+      "muscle": "upper-back",
+      "sport": "swimming",
+      "why": "Muscles between the shoulder blades set them in position for each arm.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Freestyle shoulder EMG study, PMID 1781492, https://pubmed.ncbi.nlm.nih.gov/1781492/"
+    },
+    {
+      "muscle": "obliques",
+      "sport": "swimming",
+      "why": "The side stomach muscles likely help keep your body steady as it rolls.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Front crawl trunk EMG study, 15 swimmers, PMID 34002671, https://pubmed.ncbi.nlm.nih.gov/34002671/"
+    },
+    {
+      "muscle": "front-delt",
+      "sport": "boxing",
+      "why": "The front shoulder is one of the main muscles driving a straight punch.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Straight punch EMG study, 7 boxers, PMID 40164671, https://pubmed.ncbi.nlm.nih.gov/40164671/"
+    },
+    {
+      "muscle": "triceps",
+      "sport": "boxing",
+      "why": "The triceps help straighten the arm in a rear-hand straight punch.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Straight punch EMG study, 7 boxers, PMID 40164671, https://pubmed.ncbi.nlm.nih.gov/40164671/"
+    },
+    {
+      "muscle": "forearms",
+      "sport": "boxing",
+      "why": "A forearm muscle is among the busiest in a rear-hand straight punch.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Straight punch EMG study, 7 boxers, PMID 40164671, https://pubmed.ncbi.nlm.nih.gov/40164671/"
+    },
+    {
+      "muscle": "glutes",
+      "sport": "boxing",
+      "why": "When active men punched a heavy bag, the glutes worked very hard.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Punching leg and back EMG study, 17 men, PMID 26538637, https://pubmed.ncbi.nlm.nih.gov/26538637/"
+    },
+    {
+      "muscle": "traps",
+      "sport": "boxing",
+      "why": "The traps were strongly involved in professional boxers' punching movements.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Boxing movement EMG study, PMID 2402136, https://pubmed.ncbi.nlm.nih.gov/2402136/"
+    },
+    {
+      "muscle": "chest",
+      "sport": "boxing",
+      "why": "The chest is one of the main trunk muscles in a rear-hand straight punch.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Straight punch EMG study, 7 boxers, PMID 40164671, https://pubmed.ncbi.nlm.nih.gov/40164671/"
+    },
+    {
+      "muscle": "quads",
+      "sport": "boxing",
+      "why": "The rear-leg front thigh switches on early to start a rear-hand punch.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Rear-hand punch EMG paper, 6 boxers, ISBS 2007, https://ojs.ub.uni-konstanz.de/cpa/article/view/552/491"
+    },
+    {
+      "muscle": "quads",
+      "sport": "martial-arts",
+      "why": "In side kicks, the kicking leg's front thigh drives the strike.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Sanda side kick EMG study, 10 elite athletes, PMID 41461813, https://pubmed.ncbi.nlm.nih.gov/41461813/"
+    },
+    {
+      "muscle": "glutes",
+      "sport": "martial-arts",
+      "why": "In side kicks, the kicking leg's glute helps drive the strike.",
+      "kind": "uses",
+      "strength": "some",
+      "source": "Sanda side kick EMG study, 10 elite athletes, PMID 41461813, https://pubmed.ncbi.nlm.nih.gov/41461813/"
+    },
+    {
+      "muscle": "calves",
+      "sport": "martial-arts",
+      "why": "In karate front kicks, the calf muscles work moderately to hard.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Karate front kick EMG study, PMID 41753349, https://pubmed.ncbi.nlm.nih.gov/41753349/"
+    },
+    {
+      "muscle": "lower-back",
+      "sport": "martial-arts",
+      "why": "The lower back works hard as a front-leg roundhouse kick is pulled back.",
+      "kind": "uses",
+      "strength": "limited",
+      "source": "Taekwondo roundhouse kick EMG study, 10 athletes, PMID 38344075, https://pubmed.ncbi.nlm.nih.gov/38344075/"
+    }
+  ]
+}

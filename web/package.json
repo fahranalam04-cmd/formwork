@@ -1,0 +1,31 @@
+{
+  "name": "formwork",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A 3D human figure: point at a muscle, see the lifts and sports that use it, watch him do them.",
+  "scripts": {
+    "data": "node scripts/pack-data.ts",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.0.0",
+    "@types/three": "0.187.0",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

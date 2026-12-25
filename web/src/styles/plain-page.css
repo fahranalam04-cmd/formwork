@@ -1,0 +1,78 @@
+/* The same facts as words, for a browser that cannot draw the figure. */
+.plain {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 9vh var(--margin);
+  color: #b4b8bd;
+}
+
+.plain h1 {
+  font-family: var(--display);
+  font-weight: var(--display-weight);
+  font-stretch: var(--display-stretch);
+  font-size: clamp(46px, 8vw, 104px);
+  line-height: 1;
+  color: var(--white);
+}
+
+.plain .sorry {
+  max-width: 38em;
+  margin: 26px 0 70px;
+  font-size: 18px;
+}
+
+.plain section {
+  border-top: 1px solid var(--line);
+  padding: 28px 0 44px;
+}
+
+.plain section > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+  margin-top: 22px;
+}
+
+.plain h2 {
+  font-size: 34px;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+
+.plain h3 {
+  font-size: 15px;
+  color: var(--grey);
+  margin-bottom: 10px;
+}
+
+.plain ul {
+  list-style: none;
+  padding: 0;
+}
+
+.plain li + li {
+  margin-top: 8px;
+}
+
+.plain b,
+.plain summary {
+  color: var(--white);
+  font-weight: 500;
+}
+
+.plain summary {
+  padding: 5px 0;
+  cursor: pointer;
+}
+
+.plain ol {
+  padding-left: 1.3em;
+  margin: 8px 0;
+}
+
+@media (max-width: 900px) {
+  .plain section > div {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+}

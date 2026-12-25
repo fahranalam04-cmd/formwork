@@ -1,0 +1,140 @@
+/* The strip with the named parts of a movement, and the message that stands in its place when something does
+   not load. --at is where he is, from 0 to 1. */
+.pace {
+  --at: 0;
+  position: relative;
+  display: flex;
+  gap: 3px;
+  margin-top: clamp(18px, 4vh, 40px);
+  max-width: 510px;
+  font-size: 15px;
+  color: var(--grey);
+}
+
+.pace span {
+  border-top: 2px solid rgba(255, 255, 255, 0.3);
+  padding-top: 9px;
+  flex-basis: 0;
+  flex-shrink: 0;
+  min-width: max-content;
+  white-space: nowrap;
+  transition: color 0.3s;
+}
+
+.pace span:not(:last-of-type) {
+  padding-right: 9px;
+}
+
+.pace .now {
+  color: #d5d8dc;
+}
+
+.pace i {
+  font-style: normal;
+}
+
+.pace.tight span {
+  position: relative;
+  min-width: 0;
+  padding-right: 0;
+  height: 2.1em;
+}
+
+.pace.tight i {
+  position: absolute;
+  opacity: 0;
+  transition: opacity 0.1s; /* the last name is gone before the next one comes */
+}
+
+.pace.tight .now i {
+  opacity: 1;
+  transition: opacity 0.25s 0.1s;
+}
+
+.pace.tight i.end {
+  right: 0;
+}
+
+.pace em {
+  position: absolute;
+  left: calc(var(--at) * 100%);
+  top: -5px;
+  width: 2px;
+  height: 12px;
+  background: #fff;
+  transition: scale 0.2s var(--glide);
+}
+
+.pace:has(.seek:hover, .seek:focus-visible, .seek:active) em {
+  scale: 3 1.5;
+}
+
+.seek {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -14px;
+  width: 100%;
+  height: calc(100% + 16px);
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+
+.pace:has(.seek:focus-visible) {
+  outline: 2px solid #fff;
+  outline-offset: 10px;
+}
+
+.stall {
+  color: var(--grey);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.stall:not(:empty) {
+  margin-top: 14px;
+}
+
+.playing .pace {
+  min-height: 34px;
+}
+
+/* it stands where the strip will be, so nothing moves when the strip comes */
+.playing .stall:not(:empty) {
+  margin-top: -30px;
+  height: 30px;
+}
+
+.lift:has(.stall:not(:empty)) .pace {
+  visibility: hidden;
+}
+
+/* a large screen: the small words grow with it */
+@media (min-width: 1600px) and (min-height: 940px) {
+  .pace,
+  .stall {
+    font-size: 17px;
+  }
+  .pace {
+    max-width: 580px;
+  }
+}
+
+/* a phone */
+@media (max-width: 759px) {
+  .pace {
+    margin-top: 14px;
+    font-size: 13px;
+    gap: 9px;
+  }
+}
+
+/* a short window: nine muscles, the strip and the button still stand clear of each other */
+@media (min-width: 760px) and (max-height: 830px) {
+  .playing .pace {
+    margin-top: 2.4vh;
+    margin-bottom: 14px;
+  }
+}

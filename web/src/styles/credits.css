@@ -1,0 +1,123 @@
+/* About him: what is real, and who made what. */
+.credits {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: rgba(5, 6, 7, 0.965);
+  color: #b4b8bd;
+  overflow-y: auto;
+  opacity: 0;
+  transition:
+    opacity 0.3s,
+    display 0.3s allow-discrete,
+    overlay 0.3s allow-discrete;
+}
+
+.credits[open] {
+  opacity: 1;
+}
+
+@starting-style {
+  .credits[open] {
+    opacity: 0;
+  }
+}
+
+.credits::backdrop {
+  background: none;
+}
+
+.sheet {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: clamp(30px, 9vh, 110px) var(--margin) 80px;
+}
+
+.sheet header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: clamp(30px, 6vh, 64px);
+}
+
+.sheet h2 {
+  font-family: var(--display);
+  font-weight: var(--display-weight);
+  font-stretch: var(--display-stretch);
+  font-size: clamp(42px, 5vw, 78px);
+  color: var(--white);
+  letter-spacing: var(--display-tracking);
+}
+
+.shut {
+  font-size: 16px;
+  color: var(--soft);
+  padding: 8px 0;
+}
+
+.shut:hover {
+  color: #fff;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: clamp(36px, 6vw, 96px);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.columns h3 {
+  font-size: 20px;
+  color: var(--white);
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 16px;
+}
+
+.columns p + p {
+  margin-top: 1em;
+}
+
+.columns dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 9.5em 1fr;
+  gap: 11px 20px;
+}
+
+.columns dt {
+  color: var(--white);
+}
+
+.columns dd {
+  margin: 0;
+}
+
+.columns a {
+  color: inherit;
+  text-decoration-color: rgba(255, 255, 255, 0.3);
+  text-underline-offset: 3px;
+}
+
+.columns a:hover {
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .columns dl {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .columns dd {
+    margin-bottom: 12px;
+  }
+}

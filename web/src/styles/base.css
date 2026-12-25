@@ -1,0 +1,115 @@
+/* The typefaces, the colours, and what every element starts from. */
+@font-face {
+  font-family: 'Special Gothic';
+  src: url(/fonts/special.woff2) format('woff2');
+  font-weight: 400 700;
+  font-stretch: 75% 100%;
+}
+
+@font-face {
+  font-family: 'Special Gothic Condensed';
+  src: url(/fonts/special-condensed.woff2) format('woff2');
+}
+
+:root {
+  --display: 'Special Gothic Condensed';
+  --text: 'Special Gothic';
+  --display-weight: 400;
+  --display-stretch: 100%;
+  --display-tracking: -0.01em;
+  --display-size: 1.42;
+  --display-line: 0.86;
+  --name-weight: 400;
+  --name-stretch: normal;
+  --name-track: -0.01;
+  --white: #f1f2f3;
+  --soft: #c3c6ca;
+  --grey: #979ba1;
+  --dim: #7f848a;
+  --border: rgba(255, 255, 255, 0.34);
+  --line: rgba(255, 255, 255, 0.16);
+  --black: #050607;
+  --margin: 40px;
+  --glide: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: dark;
+  --corner: radial-gradient(
+    ellipse 230px 120px at calc(var(--margin) + 38px) 48px,
+    rgba(5, 6, 7, 0.82) 20%,
+    transparent
+  );
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  background: var(--black);
+  scroll-behavior: smooth;
+}
+
+body {
+  font:
+    400 17px/1.5 var(--text),
+    system-ui,
+    sans-serif;
+  color: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 1px solid var(--white);
+  outline-offset: 6px;
+}
+
+:is(h1, h2):focus {
+  outline: none;
+}
+
+h2,
+h3 {
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+/* a phone */
+@media (max-width: 759px) {
+  :root {
+    --margin: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01s !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
