@@ -1,0 +1,175 @@
+/* Phones with little height: on their side, or small and upright with the bars of the browser around the page.
+   Nothing may stand below the edge, so the longest list scrolls instead. */
+@media (max-width: 559px), (max-height: 499px) {
+  .lift ol,
+  .playing .lift ol {
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: none;
+    mask: linear-gradient(#000 calc(100% - 12px), transparent);
+    padding-bottom: 12px;
+  }
+  .pace,
+  .stall,
+  .row {
+    flex: none;
+  }
+  .row {
+    gap: 6px;
+  }
+  .row .hold,
+  .row .slow {
+    flex: none;
+    margin-left: 0;
+    padding-inline: 8px;
+  }
+}
+
+/* small and upright */
+@media (max-width: 559px) and (max-height: 680px) {
+  .stage {
+    min-height: 440px;
+  }
+  .hello {
+    bottom: 84px;
+  }
+  .hello h1 {
+    font-size: 40px;
+  }
+  .foot {
+    bottom: 20px;
+  }
+  .side {
+    padding: 40svh 0 12px;
+    gap: 10px;
+  }
+  .lift {
+    top: 40svh;
+    bottom: 12px;
+  }
+  .name {
+    font-size: 36px;
+  }
+  .does {
+    margin-top: 2px;
+    font-size: 15px;
+    line-height: 1.35;
+  }
+  .lift ol,
+  .playing .lift ol {
+    margin-top: 8px;
+  }
+  .pace,
+  .playing .pace {
+    margin: 14px 0 6px;
+  }
+}
+
+/* on its side: wide enough for words beside him */
+@media (min-width: 560px) and (max-height: 499px) {
+  .stage {
+    min-height: 0;
+  }
+  .mark {
+    top: 16px;
+  }
+  .top {
+    top: 18px;
+  }
+
+  /* the front page */
+  .hello {
+    top: 60px;
+  }
+  .hello h1 {
+    font-size: min(64px, 17vh);
+  }
+  .hello p {
+    margin-top: 6px;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+  .foot {
+    left: min(54%, 100% - 296px); /* both buttons fit, even on the smallest one */
+    bottom: 16px;
+    flex-direction: row;
+    gap: 8px;
+    white-space: nowrap;
+  }
+  .foot span {
+    display: none;
+  }
+  .watch {
+    display: block;
+    pointer-events: auto;
+    border: 1px solid #eef1f4;
+    border-radius: 4px;
+    padding: 9px 14px;
+    font-weight: 600;
+    background: #eef1f4;
+    color: #050607;
+  }
+  .index,
+  .plays {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, auto);
+  }
+
+  /* a muscle */
+  .side {
+    padding: 56px 0 14px;
+    gap: 8px;
+  }
+  .name {
+    font-size: 38px;
+  }
+  .does {
+    margin-top: 0;
+    font-size: 15px;
+    line-height: 1.35;
+  }
+
+  /* a lift or a sport */
+  .lift,
+  .playing .lift {
+    top: 56px;
+    bottom: 14px;
+  }
+  .lift ol,
+  .playing .lift ol {
+    margin-top: 8px;
+  }
+  .lift li {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 15px;
+  }
+  .pace,
+  .playing .pace {
+    margin: 16px 0 8px;
+    font-size: 13px;
+  }
+
+  /* the way in */
+  .enter {
+    bottom: 18px;
+    gap: 10px;
+  }
+  .enter p {
+    font-size: 18px;
+  }
+  .enter button {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+  .skip {
+    bottom: 16px;
+  }
+}
+
+/* the smallest one on its side */
+@media (min-width: 560px) and (max-width: 639px) and (max-height: 499px) {
+  .count {
+    display: none;
+  }
+}

@@ -46,7 +46,7 @@ export class MovementLibrary {
   }
 
   private async load(id: string): Promise<void> {
-    const { studio, figure, poses, loop } = this.app;
+    const { studio, figure, poses, hall, loop } = this.app;
     const { data, cast } = await loadMovementFiles(id);
     const movement = new Movement(id, data, cast, () => studio.camera);
     // building a whole gym takes too long for one picture
@@ -55,7 +55,7 @@ export class MovementLibrary {
     movement.place = place;
     this.loaded.set(id, movement);
     studio.scene.add(...movement.things);
-    await studio.prepare(...movement.things);
+    await Promise.all([studio.prepare(...movement.things), data.gym && hall.build()]);
     movement.isPrepared = true;
     this.fetchPoses(id);
     loop.wake();

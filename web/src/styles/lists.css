@@ -75,7 +75,7 @@
   margin-right: auto;
 }
 
-.tabs button {
+:is(.tabs, .kinds) button {
   font-size: 15px;
   color: var(--grey);
   padding: 2px 0;
@@ -85,11 +85,11 @@
   transition: color 0.25s;
 }
 
-.tabs button:hover {
+:is(.tabs, .kinds) button:hover {
   color: #fff;
 }
 
-.tabs button[aria-pressed='true'] {
+:is(.tabs, .kinds) button[aria-pressed='true'] {
   color: #fff;
   border-color: #fff;
 }
@@ -153,6 +153,16 @@
   }
 }
 
+/* a tablet: four columns of names still fit */
+@media (max-width: 899px) {
+  .index {
+    gap: 0 10px;
+  }
+  .index button {
+    font-size: 13px;
+  }
+}
+
 /* a large screen: the small words grow with it */
 @media (min-width: 1600px) and (min-height: 940px) {
   .pick {
@@ -170,8 +180,8 @@
   }
 }
 
-/* a phone */
-@media (max-width: 759px) {
+/* a phone, also on its side */
+@media (max-width: 759px), (max-height: 499px) {
   .stage > .pick {
     left: 0;
     right: 0;

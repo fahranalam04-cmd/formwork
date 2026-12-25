@@ -21,6 +21,19 @@
   font-size: 18px;
 }
 
+.plain .again {
+  margin: -36px 0 70px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 11px 20px;
+  color: var(--white);
+}
+
+.plain .again:hover {
+  background: #fff;
+  color: #050607;
+}
+
 .plain section {
   border-top: 1px solid var(--line);
   padding: 28px 0 44px;

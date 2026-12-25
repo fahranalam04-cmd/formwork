@@ -123,7 +123,7 @@
 }
 
 /* a phone */
-@media (max-width: 759px) {
+@media (max-width: 559px), (max-width: 759px) and (min-height: 500px) {
   .pace {
     margin-top: 14px;
     font-size: 13px;

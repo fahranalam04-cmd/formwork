@@ -41,6 +41,15 @@ export class Picker {
     this.scene.add(body);
   }
 
+  /** Has the graphics driver get this drawing ready beside the page. */
+  async prepare(): Promise<void> {
+    const { renderer, camera } = this.studio;
+    renderer.setRenderTarget(this.targetOf(1, 1));
+    const ready = renderer.compileAsync(this.scene, camera);
+    renderer.setRenderTarget(null);
+    await ready;
+  }
+
   /** Everything within `radius` pixels of a point on the page, nearest first. This stops the page until it knows. */
   near(x: number, y: number, radius = 8): (Found & { distance: number })[] {
     const size = radius * 2 + 1;
@@ -130,6 +139,13 @@ export class Picker {
     this.studio.movePicture(...before.shift);
   }
 
+  private targetOf(width: number, height: number): THREE.WebGLRenderTarget {
+    const size = `${width}x${height}`;
+    const target = this.targets.get(size) ?? new THREE.WebGLRenderTarget(width, height);
+    this.targets.set(size, target);
+    return target;
+  }
+
   private draw(
     width: number,
     height: number,
@@ -137,9 +153,7 @@ export class Picker {
     soon = false,
   ): { numberAt: NumberAt; arrived: Promise<unknown> } {
     const { renderer, camera } = this.studio;
-    const size = `${width}x${height}`;
-    const target = this.targets.get(size) ?? new THREE.WebGLRenderTarget(width, height);
-    this.targets.set(size, target);
+    const target = this.targetOf(width, height);
     const pixels = new Uint8Array(width * height * 4);
 
     // everything that is changed for this drawing is put back afterwards

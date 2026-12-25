@@ -262,6 +262,9 @@ function soundByOldNames({ sound }: App) {
   };
   return new Proxy(sound, {
     get(target, name: string) {
+      if (name === 'ready') {
+        return target.load(); // a check that waits for the sounds also has to ask for them
+      }
       const value = others[name] ?? Reflect.get(target, names[name] ?? name, target);
       return typeof value === 'function' ? (value as () => unknown).bind(target) : value;
     },

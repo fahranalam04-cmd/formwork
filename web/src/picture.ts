@@ -91,9 +91,11 @@ function workAhead(app: App): void {
   const { workout, pointed, closeUp, open, readiness, age } = state;
   if (pulldown.isPrepared && !readiness && !workout && !pointed && !closeUp && !open) {
     rehearsal.step();
+  } else {
+    rehearsal.breakOff();
   }
   if (age > WORK_AHEAD) {
-    pulldown.fetch();
+    pulldown.fetchAhead();
   }
   const isCalm = age > LIGHTS_UP && !camera.slide.isMoving && !pointed;
   if (isCalm && pulldown.loadOne()) {

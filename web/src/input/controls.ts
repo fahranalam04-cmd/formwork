@@ -5,15 +5,20 @@ import { GYM_LIFTS } from '../data/lifts';
 import type { MuscleId } from '../data/muscles';
 import { musclesOf } from '../data/sports';
 import type { Target } from '../state';
-import { around, find } from '../ui/dom';
+import { around, find, wait } from '../ui/dom';
+import type { List } from '../ui/muscle-page';
 import type { Tab } from '../ui/sheet';
 
 /** Milliseconds: the second half of a double click must not press what has come up under the pointer. */
 const DOUBLE_CLICK = 400;
+/** Milliseconds the way in waits for its sounds. The ones that come later join in. */
+const SOUND_PATIENCE = 2500;
 
 export class Controls {
   /** the page itself moves the focus right now, so nothing should be pointed at */
   private isQuiet = false;
+  /** Escape was pressed while the way in still waited for its sounds */
+  private wantsToSkip = false;
 
   constructor(private readonly app: App) {
     this.wireNames();
@@ -103,8 +108,14 @@ export class Controls {
   }
 
   private wireSteps(): void {
-    const { root, camera, musclePage, workoutPage } = this.app;
+    const { root, camera, musclePage, workoutPage, sound } = this.app;
     this.onClick('.back', () => musclePage.close());
+    for (const button of root.querySelectorAll<HTMLElement>('.kinds button')) {
+      button.addEventListener('click', () => {
+        musclePage.chooseList(button.dataset.list as List);
+        sound.nameAppears(button.dataset.list === 'sports' ? 'chest' : 'quads');
+      });
+    }
     this.onClick('.prev', () => musclePage.step(-1));
     this.onClick('.next', () => musclePage.step(1));
     this.onClick('.turn', () => {
@@ -144,15 +155,32 @@ export class Controls {
   }
 
   private wireWayIn(): void {
-    const { wayIn } = this.app;
-    this.onClick('.go', () => wayIn.enter(true));
+    const { root, wayIn, sound } = this.app;
+    const withSound = find(root, '.go');
+    // whoever comes near the button will probably press it, so the sounds are already on their way
+    withSound.addEventListener('pointerenter', () => sound.load().catch(() => null), { once: true });
+    withSound.addEventListener('click', () => void this.enterWithSound(withSound));
     this.onClick('.hush', () => wayIn.enter(false));
     this.onClick('.skip', () => wayIn.skip());
+  }
+
+  /** The first plates should not land in silence, but a slow connection should not hold him up for long either. */
+  private async enterWithSound(button: HTMLElement): Promise<void> {
+    const { wayIn, sound } = this.app;
+    const slow = setTimeout(() => (button.textContent = 'Loading the sound'), 150);
+    this.wantsToSkip = false;
+    const hasFailed = await Promise.race([sound.wake().then(desk => !desk), wait(SOUND_PATIENCE)]);
+    clearTimeout(slow);
+    wayIn.enter(!hasFailed); // without its sounds he still comes together
+    if (this.wantsToSkip) {
+      wayIn.skip();
+    }
   }
 
   private press({ key }: KeyboardEvent): void {
     const { state, wayIn, sheet, musclePage } = this.app;
     if (key === 'Escape' && wayIn.isRunning) {
+      this.wantsToSkip = true;
       wayIn.skip();
     } else if (key === 'Escape' && state.sheetOpen) {
       sheet.show(false);

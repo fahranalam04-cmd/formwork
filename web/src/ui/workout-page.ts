@@ -55,7 +55,7 @@ export class WorkoutPage {
     find(root, '.lift .name').textContent = words.name;
     find(root, '.lift .does').textContent = words.note ? `${words.cue} ${words.note}` : words.cue;
     find(root, '.lift ol').innerHTML = words.how.map(step => `<li>${step}</li>`).join('');
-    find(root, '.unlift').textContent = `Back to ${content.muscles[part].name.toLowerCase()}`;
+    this.nameBack(content.muscles[part].name.toLowerCase());
     this.markStep(0);
     this.finishOpening(id, buttonBox, byKeyboard);
   }
@@ -86,11 +86,14 @@ export class WorkoutPage {
       })
       .join('');
     this.light(main);
-    find(root, '.unlift').textContent = fromFront
-      ? 'Back to the body'
-      : `Back to ${content.muscles[part].name.toLowerCase()}`;
+    this.nameBack(fromFront ? 'the body' : content.muscles[part].name.toLowerCase());
     strip.show(id);
     this.finishOpening(id, buttonBox, byKeyboard);
+  }
+
+  /** Where Back leads. A narrow page has no room for that and only says "Back". */
+  private nameBack(to: string): void {
+    find(this.app.root, '.unlift').innerHTML = `Back<span class="wide"> to ${to}</span>`;
   }
 
   private get startSpeed(): number {

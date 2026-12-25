@@ -1,7 +1,7 @@
 // Saved poses: fetched and worked out beside the page by poses.worker.ts, then handed to the graphics chip one at a
 // time, so that loading a movement never makes the picture stutter.
 import * as THREE from 'three';
-import { SITE } from '../data/packs';
+import { SITE } from '../data/download';
 import type { Studio } from '../scene/studio';
 import porterFragment from './shaders/porter.frag.glsl?raw';
 import porterVertex from './shaders/porter.vert.glsl?raw';

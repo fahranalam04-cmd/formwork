@@ -5,6 +5,7 @@ import * as THREE from 'three';
 import type { MovementData } from '../data/types';
 import { clamp01, smoothest } from '../maths/numbers';
 import { Ground } from '../places/ground';
+import { inTurns, shapeLater } from '../places/in-turns';
 import noise from '../places/shaders/noise.glsl?raw';
 import reveal from '../places/shaders/reveal.glsl?raw';
 import type { Uniform } from '../scene/room';
@@ -68,7 +69,9 @@ export class Hall {
   /** how much of it is there, 0 to 1 */
   shown = 0;
   private readonly room = new THREE.Group();
-  private readonly walls: Wall[];
+  /** none until it has been built */
+  private walls: Wall[] = [];
+  private building: Promise<void> | null = null;
   private readonly floor: THREE.Mesh;
   private readonly reach: Uniform<number> = { value: 0 };
   /** how far to the sides the walls are lit */
@@ -80,7 +83,6 @@ export class Hall {
   constructor(private readonly studio: Studio) {
     this.group.visible = false;
     this.group.add(this.room);
-    this.walls = this.buildWalls();
     const floor = new Ground(
       {
         reach: this.reach,
@@ -94,6 +96,15 @@ export class Hall {
     this.floor = floor.build();
     this.group.add(this.floor);
     studio.notInMirror.push(this.group);
+  }
+
+  /** Builds the walls the first time a lift asks for them, a little at a time. The front page does without. */
+  build(): Promise<void> {
+    this.building ??= (async () => {
+      this.walls = await inTurns(() => this.buildWalls());
+      await this.studio.prepare(this.group);
+    })();
+    return this.building;
   }
 
   private buildWalls(): Wall[] {
@@ -115,8 +126,12 @@ export class Hall {
       });
       const sheet = new THREE.PlaneGeometry(HALF_HALL * 6, HEIGHT).translate(0, HEIGHT / 2, 0);
       const flat = new THREE.Mesh(sheet, concrete);
-      const geometry = buildWallEquipment(build);
-      const equipment = [0, 1, 2].map(() => new THREE.Mesh(geometry, equipmentMaterial));
+      const equipment = [0, 1, 2].map(() => new THREE.Mesh(undefined, equipmentMaterial));
+      shapeLater(equipment[0], () => {
+        const geometry = buildWallEquipment(build);
+        equipment[1].geometry = equipment[2].geometry = geometry;
+        return geometry;
+      });
       const group = new THREE.Group();
       for (const part of [flat, ...equipment]) {
         part.frustumCulled = false;

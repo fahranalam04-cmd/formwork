@@ -68,8 +68,6 @@ export class Motes {
   readonly group = new THREE.Group();
   readonly heads: THREE.Points<THREE.BufferGeometry, THREE.ShaderMaterial>;
   readonly tails: THREE.LineSegments<THREE.BufferGeometry, THREE.ShaderMaterial>;
-  /** draws them once although there is nothing to see, so the graphics driver is ready for them */
-  drawOnce = false;
 
   private readonly dust: Dust;
   private readonly motes: Mote[];
@@ -162,9 +160,7 @@ export class Motes {
     this.power = mix(this.power, this.muscle ? power : 0, approach(seconds, this.muscle ? 7 : 5));
 
     const isLit = this.power > 0.004;
-    this.heads.visible = isLit || this.drawOnce;
-    this.tails.visible = isLit || this.drawOnce;
-    this.drawOnce = false;
+    this.heads.visible = this.tails.visible = isLit;
     if (!isLit) {
       if (!this.muscle) {
         this.motes.forEach(mote => (mote.path = null));

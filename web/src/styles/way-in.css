@@ -123,7 +123,7 @@
 }
 
 /* a phone */
-@media (max-width: 759px) {
+@media (max-width: 559px), (max-width: 759px) and (min-height: 500px) {
   .enter div {
     flex-direction: column;
     width: min(300px, 78vw);

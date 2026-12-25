@@ -16,7 +16,6 @@ export class Sheet {
     state.sheetOpen = on;
     if (on) {
       pointing.pointAt(null);
-      this.chooseTab('sports');
     }
     root.classList.toggle('listing', on);
     const opener = find(root, '.watch');

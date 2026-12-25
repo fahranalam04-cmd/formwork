@@ -18,3 +18,6 @@ export function restartAnimation(element: HTMLElement, className: string): void 
   void element.offsetWidth; // asking for a size makes the browser notice that the class was gone
   element.classList.add(className);
 }
+
+export const wait = (milliseconds: number): Promise<void> =>
+  new Promise(resolve => setTimeout(resolve, milliseconds));

@@ -8,6 +8,7 @@
       name="description"
       content="A 3D figure you can take apart by eye: point at a muscle, see the lifts that train it and the sports that use it, and watch him do them."
     />
+    <meta name="author" content="Fahran Alam" />
     <meta name="theme-color" content="#050607" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Formwork" />
@@ -20,9 +21,14 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/icon.svg" />
+    <!-- what the first picture needs, fetched while the script is still on its way -->
+    <link rel="preload" href="/fonts/special-condensed.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/special.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/data/content.json" as="fetch" crossorigin />
+    <link rel="preload" href="/data/man.bin" as="fetch" crossorigin />
   </head>
   <body>
-    <section class="stage" id="live">
+    <main class="stage" id="live">
       <canvas
         aria-label="A human figure showing every muscle. Use the list of muscles to explore it with a keyboard."
       ></canvas>
@@ -56,7 +62,7 @@
             >Point at any part of him to move in on it. Press a muscle for the lifts that train it, or a sport
             to watch him play it.</span
           ><span class="finger"
-            >Tap any part of him to move in. Tap a muscle again for its sports and lifts.</span
+            >Tap any part of him to move in. Tap a muscle again for its lifts and sports.</span
           >
         </p>
       </div>
@@ -74,12 +80,16 @@
           <h2 class="name" tabindex="-1"></h2>
           <p class="does"></p>
         </div>
+        <p class="kinds" role="group" aria-label="What to list">
+          <button data-list="lifts" aria-pressed="true">Lifts that train it</button
+          ><button data-list="sports" aria-pressed="false">Sports that use it</button>
+        </p>
         <div class="more">
-          <div>
+          <div class="for-sports">
             <h2>Sports that use it</h2>
             <ul class="sports"></ul>
           </div>
-          <div>
+          <div class="for-lifts">
             <h2>Lifts that train it</h2>
             <ul class="moves"></ul>
           </div>
@@ -104,14 +114,14 @@
         </div>
       </div>
       <div class="foot">
-        <button class="watch" aria-haspopup="true" aria-expanded="false">Watch him play</button
+        <button class="watch" aria-haspopup="true" aria-expanded="false">Muscles and sports</button
         ><button class="turn">Turn around</button><span>or drag to spin him</span>
       </div>
       <div class="wait">
-        <p class="word" aria-hidden="true"><b>Form</b><b>work</b></p>
+        <p class="word" aria-hidden="true"><b data-lit="Form">Form</b><b data-lit="work">work</b></p>
         <p class="busy" role="status">Loading the figure</p>
       </div>
-    </section>
+    </main>
     <dialog class="credits" aria-labelledby="credits-title">
       <div class="sheet">
         <header>
@@ -120,6 +130,12 @@
         </header>
         <div class="columns">
           <div>
+            <h3>Who made it</h3>
+            <p class="maker">
+              Fahran Alam directed this site: what it is, how it looks and sounds, and when it was good
+              enough. AI agents wrote the code.
+              <a href="https://github.com/fahranalam04-cmd/formwork">See the code and how it was made</a>.
+            </p>
             <h3>What is real</h3>
             <p>
               The thirteen sports were recorded from real people and fitted to this figure. The lifts were

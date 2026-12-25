@@ -6,10 +6,13 @@ import { isSport } from '../data/sports';
 import { PULLDOWN } from '../movement/pulldown-times';
 import type { Target } from '../state';
 import { find } from './dom';
+import { SMALL } from './page-size';
 
 /** More than six would not fit beside him. */
 const LIFTS_SHOWN = 6;
-const PHONE_WIDTH = 760;
+
+/** On a small screen one of them shows at a time. */
+export type List = 'lifts' | 'sports';
 
 export class MusclePage {
   constructor(private readonly app: App) {
@@ -87,6 +90,15 @@ export class MusclePage {
     }
   }
 
+  chooseList(list: List): void {
+    const { root } = this.app;
+    find(root, '.side').dataset.list = list;
+    find(root, '.more').scrollTop = 0;
+    root.querySelectorAll<HTMLElement>('.kinds button').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.list === list));
+    });
+  }
+
   private sportsList(part: MuscleId): string {
     const { content } = this.app;
     const items = content.muscles[part].sports.filter(isSport).map(sport => {
@@ -117,7 +129,7 @@ export class MusclePage {
     const { root, state } = this.app;
     const sports = [...root.querySelectorAll('.sports li')];
     sports.forEach(sport => sport.classList.remove('also'));
-    if (!state.open || innerWidth < PHONE_WIDTH) {
+    if (!state.open || SMALL.matches) {
       return;
     }
     const list = find(root, '.sports');

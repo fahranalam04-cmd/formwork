@@ -7,7 +7,7 @@
   margin: 0;
   padding: 0;
   border: 0;
-  background: rgba(5, 6, 7, 0.965);
+  background: var(--black);
   color: #b4b8bd;
   overflow-y: auto;
   opacity: 0;
@@ -77,6 +77,10 @@
   padding-bottom: 14px;
   border-bottom: 1px solid var(--line);
   margin-bottom: 16px;
+}
+
+.columns .maker {
+  margin-bottom: clamp(30px, 5vh, 48px);
 }
 
 .columns p + p {

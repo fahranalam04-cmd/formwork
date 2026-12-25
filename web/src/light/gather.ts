@@ -3,6 +3,7 @@
 import * as THREE from 'three';
 import { clamp01, mix } from '../maths/numbers';
 import { seededRandom } from '../maths/random';
+import { type Breathe, doLater } from '../places/in-turns';
 import type { Uniform } from '../scene/room';
 import { patchMaterial } from '../scene/shader-patches';
 import { ADDED_LIGHT } from './glow';
@@ -30,9 +31,11 @@ export class Gather {
   private readonly pixels: Uniform<number> = { value: 1 };
   private readonly patched = new Set<THREE.Material>();
 
+  /** To be made with inTurns(): looking at a hundred thousand triangles takes longer than one picture. */
   constructor(readonly machine: THREE.Group) {
     machine.updateMatrixWorld(true);
-    const geometry = scatterPoints(collectTriangles(machine));
+    const geometry = new THREE.BufferGeometry();
+    doLater(async breathe => scatterPoints(await collectTriangles(machine, breathe), geometry));
     machine.traverse(part => {
       if (part instanceof THREE.Mesh) {
         this.letRise(part, part.name !== 'label');
@@ -84,7 +87,7 @@ export class Gather {
 }
 
 /** Every triangle of the machine (without its number plates), where it lies in the machine. */
-function collectTriangles(machine: THREE.Group): Triangle[] {
+async function collectTriangles(machine: THREE.Group, breathe: Breathe): Promise<Triangle[]> {
   const triangles: Triangle[] = [];
   let area = 0;
   const intoMachine = new THREE.Matrix4().copy(machine.matrixWorld).invert();
@@ -95,10 +98,13 @@ function collectTriangles(machine: THREE.Group): Triangle[] {
     const point = attributes.position as THREE.BufferAttribute;
     return new THREE.Vector3().fromBufferAttribute(point, index ? index.getX(i) : i).applyMatrix4(place);
   };
+  const parts: THREE.Mesh[] = [];
   machine.traverse(part => {
-    if (!(part instanceof THREE.Mesh) || part.name === 'label') {
-      return;
+    if (part instanceof THREE.Mesh && part.name !== 'label') {
+      parts.push(part);
     }
+  });
+  for (const part of parts) {
     const corners = (part.geometry.index ?? part.geometry.attributes.position).count;
     const copies = part instanceof THREE.InstancedMesh ? part.count : 1;
     for (let n = 0; n < copies; n++) {
@@ -114,14 +120,17 @@ function collectTriangles(machine: THREE.Group): Triangle[] {
           area += size;
           triangles.push([area, a, b, c]);
         }
+        if (i % 1500 === 0) {
+          await breathe();
+        }
       }
     }
-  });
+  }
   return triangles;
 }
 
 /** Points spread evenly over the surface, each with the place it comes from and the moment it sets off. */
-function scatterPoints(triangles: Triangle[]): THREE.BufferGeometry {
+function scatterPoints(triangles: Triangle[], geometry: THREE.BufferGeometry): void {
   const random = seededRandom(5);
   const whole = triangles[triangles.length - 1][0];
   const position: number[] = [];
@@ -151,12 +160,10 @@ function scatterPoints(triangles: Triangle[]): THREE.BufferGeometry {
       end.push(which);
     }
   }
-  const geometry = new THREE.BufferGeometry();
   geometry.setAttribute('position', new THREE.Float32BufferAttribute(position, 3));
   geometry.setAttribute('offset', new THREE.Float32BufferAttribute(offset, 3));
   geometry.setAttribute('late', new THREE.Float32BufferAttribute(late, 1));
   geometry.setAttribute('end', new THREE.Float32BufferAttribute(end, 1));
-  return geometry;
 }
 
 /** The triangle that a place in the added-up areas falls in, found by halving the list again and again. */

@@ -1,13 +1,24 @@
 import { MUSCLES, type MuscleId } from '../data/muscles';
 import type { Content } from '../data/types';
+import { find } from './dom';
 
-/** The same facts as words, for a browser that cannot draw the figure. */
-export function plainPage(content: Content): string {
-  return `<h1>See what you train.</h1>
-    <p class="sorry">This page draws a moving 3D figure, and this browser could not start it. Turning on hardware
-      acceleration in the browser&rsquo;s settings, or using another browser, usually fixes that. Everything it
-      teaches is written below.</p>
-    ${MUSCLES.map(muscle => muscleSection(content, muscle)).join('')}`;
+const NO_3D = `This page draws a moving 3D figure, and this browser could not start it. Turning on hardware
+  acceleration in the browser&rsquo;s settings, or using another browser, usually fixes that.`;
+const NOT_LOADED = 'The 3D figure did not load. Check your connection and try again.';
+
+/**
+ * The same facts as words, for when he cannot be drawn. `content`: null if not even the words arrived.
+ * `mayTryAgain`: something did not load, which is no fault of the browser.
+ */
+export function showPlainPage(content: Content | null, mayTryAgain: boolean): void {
+  const plain = find(document, '.plain');
+  const reason = mayTryAgain ? NOT_LOADED : NO_3D;
+  plain.innerHTML = `<h1>See what you train.</h1>
+    <p class="sorry" role="alert">${reason}${content ? ' Everything the page teaches is written below.' : ''}</p>
+    ${mayTryAgain ? '<button class="again">Try again</button>' : ''}
+    ${content ? MUSCLES.map(muscle => muscleSection(content, muscle)).join('') : ''}`;
+  plain.querySelector('.again')?.addEventListener('click', () => location.reload());
+  plain.hidden = false;
 }
 
 function muscleSection({ muscles, sports, exercises, links }: Content, id: MuscleId): string {

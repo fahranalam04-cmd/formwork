@@ -1,10 +1,7 @@
 // The site's data comes in a few packs, each holding many small files. (One request for a movement instead of
 // three, and one for ninety sounds.) scripts/pack.ts writes them, unpack.ts takes them apart.
+import { download, SITE } from './download';
 import { type Pack, unpack } from './unpack';
-
-/** The folder the site lives in. It may be any folder, so nothing starts with a "/". */
-export const SITE: string = new URL(import.meta.env.BASE_URL, self.document?.baseURI ?? self.location.href)
-  .href;
 
 const PACKS_KEPT = 5;
 const opened = new Map<string, Promise<Pack>>();
@@ -16,12 +13,7 @@ export function openPack(address: string, site = SITE): Promise<Pack> {
   if (known) {
     return known;
   }
-  const pack = fetch(url).then(async response => {
-    if (!response.ok) {
-      throw new Error(`${address} did not load`);
-    }
-    return unpack(await response.arrayBuffer());
-  });
+  const pack = download(address, async response => unpack(await response.arrayBuffer()), site);
   opened.set(url, pack);
   pack.catch(() => opened.delete(url)); // asked for again next time
   if (opened.size > PACKS_KEPT) {

@@ -164,7 +164,6 @@ export class Sound extends SoundPlayer {
     if (!isSport(sport)) {
       return Promise.resolve();
     }
-    this.load();
     const known = this.sports.get(sport);
     if (known) {
       return known;
@@ -172,7 +171,7 @@ export class Sound extends SoundPlayer {
     const pack = `sound/${sport}.bin`;
     const files = allTakes(SCORES[sport].takes).map(name => [`${sport}/${name}`, pack, `${name}.flac`]);
     files.push([`${sport}/place`, pack, 'place.mp3']);
-    const loading = this.ready
+    const loading = this.load()
       .then(() => this.decode(files as [string, string, string][]))
       .catch((error: Error) => {
         this.sports.delete(sport);
@@ -208,7 +207,7 @@ export class Sound extends SoundPlayer {
     this.log.push({ t: this.now(), place: sport, to: volume, over: seconds });
     void this.wake().then(desk => {
       if (!volume || this.place === sport) {
-        desk.setPlace(this.toContextTime(this.now()), `${sport}/place`, volume, seconds);
+        desk?.setPlace(this.toContextTime(this.now()), `${sport}/place`, volume, seconds);
       }
     });
   }

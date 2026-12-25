@@ -4,12 +4,13 @@ import * as THREE from 'three';
 import type { App } from '../app';
 import { Spring } from '../camera/spring';
 import type { Point } from '../camera/view';
-import { SITE } from '../data/packs';
+import { downloadJson } from '../data/download';
 import type { PoseDelivery } from '../figure/pose-store';
 import type { CableRig } from '../gym/cable-rig';
 import { latPulldown } from '../gym/lat-pulldown';
 import { Gather } from '../light/gather';
 import { approach, clamp01, mix, smoothest } from '../maths/numbers';
+import { inTurns } from '../places/in-turns';
 import { LOOK } from '../scene/look';
 import type { Workout } from '../state';
 import {
@@ -33,6 +34,8 @@ import {
 const SETTLE = 0.25;
 /** The pull that shows the muscle best, for somebody who wants nothing to move. */
 const STILL_PULL = 0.55;
+/** Milliseconds */
+const PAUSE_AFTER_FAILURE = 8000;
 /** Pixels to centimetres for the points of light: twice the slope of the camera's lens. */
 const LENS = 0.3527;
 
@@ -41,7 +44,7 @@ export type Grip = [y: number, z: number];
 type SavedGrips = Record<string, Record<'L' | 'R', number[]>>;
 
 export async function fetchGrips(): Promise<Grip[]> {
-  const saved = (await (await fetch(new URL('data/figure/poses.json', SITE))).json()) as SavedGrips;
+  const saved = await downloadJson<SavedGrips>('data/figure/poses.json');
   return GRIP_NAMES.map(name => {
     const { L, R } = saved[name];
     return [(L[1] + R[1]) / 2, (L[2] + R[2]) / 2];
@@ -53,12 +56,15 @@ export class Pulldown {
   pull = 0;
   /** above 0: the light is going down on him */
   fall = 0;
-  /** the graphics chip has the machine */
+  /** the machine has been built, and the graphics chip has it */
   isPrepared = false;
-  readonly machine: Gather;
+  /** null until it has been built: the front page does not wait for it */
+  machine: Gather | null = null;
 
-  private readonly rig: CableRig;
+  private rig: CableRig | null = null;
+  private building: Promise<void> | null = null;
   private delivery: PoseDelivery | null = null;
+  private failedAt = -Infinity;
   /** seconds since he sat down */
   private clock = 0;
   /** how fast he sits down (above 0) or stands up */
@@ -76,25 +82,40 @@ export class Pulldown {
   constructor(
     private readonly app: App,
     private readonly grips: Grip[],
-  ) {
-    this.rig = latPulldown();
-    finishMachine(this.rig.group);
-    this.moveHand(0);
-    this.machine = new Gather(this.rig.group);
-    this.rig.group.position.z = SEAT;
-    this.machine.light.position.z = SEAT;
-    app.studio.scene.add(this.rig.group, this.machine.light);
-  }
+  ) {}
 
   // ---- loading
 
+  /** Builds the machine a little at a time, so the picture never stops for it. */
+  private async build(): Promise<void> {
+    const { studio, hall, loop } = this.app;
+    const rig = (this.rig = await inTurns(latPulldown));
+    finishMachine(rig.group);
+    this.moveHand(0);
+    const machine = (this.machine = await inTurns(() => new Gather(rig.group)));
+    rig.group.position.z = machine.light.position.z = SEAT;
+    studio.scene.add(rig.group, machine.light);
+    await Promise.all([hall.build(), studio.prepare(rig.group, machine.light)]);
+    this.isPrepared = true;
+    loop.wake();
+  }
+
+  /** The same before anybody has asked for it, so a lost connection is given a few seconds. */
+  fetchAhead(): void {
+    if (performance.now() - this.failedAt > PAUSE_AFTER_FAILURE) {
+      this.fetch();
+    }
+  }
+
   fetch(): void {
+    this.building ??= this.build();
     if (this.delivery) {
       return;
     }
     this.delivery = this.app.poses.fetch(PULLDOWN_POSES);
     this.delivery.wait.catch((error: Error) => {
       this.delivery = null;
+      this.failedAt = performance.now();
       this.app.workoutPage.didNotLoad(PULLDOWN, error);
     });
   }
@@ -233,7 +254,7 @@ export class Pulldown {
         state.carried = carry.holdOn('lats');
       }
     }
-    this.machine.set(
+    this.machine?.set(
       clamp01((readiness - 0.16) / 0.7),
       smoothest((readiness - 0.36) / 0.64),
       this.pixelsPerCentimetre,
@@ -252,7 +273,7 @@ export class Pulldown {
     const at = pull * 10;
     const i = Math.min(9, Math.floor(at));
     const [y, z] = ([0, 1] as const).map(axis => mix(this.grips[i][axis], this.grips[i + 1][axis], at - i));
-    this.rig.setHand({ x: 0, y, z });
+    this.rig?.setHand({ x: 0, y, z });
   }
 
   /** The camera leans in a little on the muscle as it works. */
@@ -271,7 +292,7 @@ export class Pulldown {
     this.pull = this.pace = this.fall = 0;
     this.lettingGo = null;
     this.isCarrying = false;
-    this.machine.set(0, 0, this.pixelsPerCentimetre);
+    this.machine?.set(0, 0, this.pixelsPerCentimetre);
     studio.lights.rig.position.z = studio.floor.position.z = 0;
     figure.stand();
     state.effort = 0;

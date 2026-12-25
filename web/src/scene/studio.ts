@@ -4,7 +4,7 @@ import type { EffectComposer } from 'three/addons/postprocessing/EffectComposer.
 import type { Reflector } from 'three/addons/objects/Reflector.js';
 import type { Point, View } from '../camera/view';
 import { radians } from '../maths/numbers';
-import { type FilmUniforms, makeFilm } from './film';
+import { type FilmSteps, type FilmUniforms, makeFilm } from './film';
 import { Lights } from './lights';
 import { type Backdrop, type Floor, makeBackdrop, makeFloor, makeMirror, type Uniform } from './room';
 
@@ -18,6 +18,7 @@ export class Studio {
   readonly mirror: Reflector;
   readonly composer: EffectComposer;
   readonly film: FilmUniforms;
+  private readonly filmSteps: FilmSteps;
   /** seconds, for everything that drifts or sways */
   readonly time: Uniform<number> = { value: 0 };
   /** things that must not be seen in the polished floor */
@@ -38,6 +39,8 @@ export class Studio {
       powerPreference: 'high-performance',
       preserveDrawingBuffer: true,
     });
+    // looking for mistakes in every shader makes the page wait for the graphics driver, one shader after another
+    this.renderer.debug.checkShaderErrors = import.meta.env.DEV;
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
     this.renderer.toneMappingExposure = 1;
     this.renderer.shadowMap.enabled = true;
@@ -50,9 +53,10 @@ export class Studio {
     this.mirror = makeMirror(this.renderer, () => [this.backdrop, this.floor, ...this.notInMirror]);
     this.scene.add(this.backdrop, this.floor, this.mirror);
 
-    const { composer, uniforms } = makeFilm(this.renderer, this.scene, this.camera);
+    const { composer, uniforms, steps } = makeFilm(this.renderer, this.scene, this.camera);
     this.composer = composer;
     this.film = uniforms;
+    this.filmSteps = steps;
   }
 
   /** Call this when anything that throws a shadow has moved. */
@@ -147,6 +151,19 @@ export class Studio {
     });
     this.renderer.setRenderTarget(null);
     await Promise.all(jobs);
+  }
+
+  /** Everything in the room and every step of the film look, side by side, before the first picture is drawn. */
+  async prepareFirstPicture(): Promise<void> {
+    const { renderer, camera, composer } = this;
+    const { between, last } = this.filmSteps;
+    const room = this.prepare(this.scene);
+    // on their own, not as things in the room: with its lamps they would be prepared as something else
+    const onScreen = renderer.compileAsync(last, camera);
+    renderer.setRenderTarget(composer.renderTarget1);
+    const steps = renderer.compileAsync(between, camera);
+    renderer.setRenderTarget(null);
+    await Promise.all([room, onScreen, steps]);
   }
 
   render(seconds = 0): void {

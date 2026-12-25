@@ -3,6 +3,7 @@
 import * as THREE from 'three';
 import { clamp01, easeBetween } from '../../maths/numbers';
 import { seededRandom } from '../../maths/random';
+import { doLater } from '../../places/in-turns';
 import { patchMaterial } from '../../scene/shader-patches';
 import machineFragment from '../shaders/machine.frag.glsl?raw';
 import machineVertex from '../shaders/machine.vert.glsl?raw';
@@ -107,21 +108,35 @@ export function paintTexture(
   return texture;
 }
 
-/** A square height map: `height` gives 0 to 1 for every pixel. */
+/** A square height map: `height` gives 0 to 1 for every pixel. It is painted row by row, later if that is possible. */
 function paintHeights(width: number, size: number, height: (x: number, y: number) => number): THREE.Texture {
-  return paintTexture(
-    width,
-    width,
-    picture => {
-      const image = picture.createImageData(width, width);
-      for (let i = 0; i < width * width; i++) {
-        const grey = clamp01(height(i % width, Math.floor(i / width))) * 255;
-        image.data.set([grey, grey, grey, 255], i * 4);
-      }
-      picture.putImageData(image, 0, 0);
-    },
-    size,
-  );
+  let picture!: CanvasRenderingContext2D;
+  const texture = paintTexture(width, width, canvas => (picture = canvas), size);
+  const image = picture.createImageData(width, width);
+  const paintRow = (y: number): void => {
+    for (let x = 0; x < width; x++) {
+      const grey = clamp01(height(x, y)) * 255;
+      image.data.set([grey, grey, grey, 255], (y * width + x) * 4);
+    }
+  };
+  const finish = (): void => {
+    picture.putImageData(image, 0, 0);
+    texture.needsUpdate = true;
+  };
+  const isLeftForLater = doLater(async breathe => {
+    for (let y = 0; y < width; y++) {
+      paintRow(y);
+      await breathe();
+    }
+    finish();
+  });
+  if (!isLeftForLater) {
+    for (let y = 0; y < width; y++) {
+      paintRow(y);
+    }
+    finish();
+  }
+  return texture;
 }
 
 /**

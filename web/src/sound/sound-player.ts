@@ -29,15 +29,12 @@ export abstract class SoundPlayer {
   isOn = false;
   readonly log: LogEntry[] = [];
   readonly bank: SoundBank = {};
-  /** settles when the page's own sounds have been loaded */
-  readonly ready: Promise<void>;
   /** the browser's sound, once a button has been pressed */
   context: AudioContext | null = null;
-  /** starts loading. The figure comes first, and then what he sounds like */
-  load!: () => void;
   /** when each kind of sound was heard last, in milliseconds */
   lastHeard: Record<string, number> = {};
 
+  private loading: Promise<void> | null = null;
   private desk: MixingDesk | null = null;
   private readonly playing = new Set<Handle>();
   private readonly lastTake: Record<string, number> = {};
@@ -45,10 +42,6 @@ export abstract class SoundPlayer {
   private sleepTimer = 0;
 
   constructor(private readonly button: HTMLElement) {
-    this.ready = new Promise<void>(start => (this.load = start)).then(() =>
-      this.decode(PAGE_SOUNDS.map(name => [name, 'sound.bin', `${name}.flac`])),
-    );
-    this.ready.catch((error: Error) => console.warn('no sound:', error.message));
     button.addEventListener('click', () => void this.turn(!this.isOn));
     addEventListener('keydown', event => {
       const isPlainM = event.key.toLowerCase() === 'm' && !event.ctrlKey && !event.metaKey && !event.altKey;
@@ -65,6 +58,18 @@ export abstract class SoundPlayer {
       }
     });
     this.showSwitch();
+  }
+
+  /** The page's own sounds. Nobody downloads them who does not want to hear them. After a failure it tries again. */
+  load(): Promise<void> {
+    if (!this.loading) {
+      this.loading = this.decode(PAGE_SOUNDS.map(name => [name, 'sound.bin', `${name}.flac`]));
+      this.loading.catch((error: Error) => {
+        this.loading = null;
+        console.warn('no sound:', error.message);
+      });
+    }
+    return this.loading;
   }
 
   protected async decode(files: [name: string, pack: string, file: string][]): Promise<void> {
@@ -86,11 +91,19 @@ export abstract class SoundPlayer {
     return performance.now();
   }
 
-  /** Browsers only allow sound after a press, so this is never called before one. */
-  async wake(): Promise<MixingDesk> {
-    this.load();
+  /**
+   * Browsers only allow sound after a press, so this is never called before one. Null if the sounds did not come:
+   * then the switch says so, and pressing it tries again.
+   */
+  async wake(): Promise<MixingDesk | null> {
     this.context ??= new AudioContext({ latencyHint: 'interactive', sampleRate: SAMPLE_RATE });
-    await Promise.all([this.context.resume(), this.ready]);
+    try {
+      await Promise.all([this.context.resume(), this.load()]);
+    } catch {
+      this.isOn = false;
+      this.showSwitch();
+      return null;
+    }
     this.desk ??= new MixingDesk(this.context, this.bank);
     return this.desk;
   }
@@ -111,6 +124,9 @@ export abstract class SoundPlayer {
       return;
     }
     const desk = await this.wake();
+    if (!desk || !this.isOn) {
+      return; // it did not load, or he has switched it off again by now
+    }
     desk.setSwitch(0, false);
     this.play('switch', { gain: 0 });
     this.startBed(1.5);
@@ -122,7 +138,11 @@ export abstract class SoundPlayer {
 
   protected startBed(seconds: number, from = this.now()): void {
     this.log.push({ t: from, bed: BED, over: seconds });
-    void this.wake().then(desk => desk.setBed(this.toContextTime(from), BED, seconds));
+    void this.wake().then(desk => {
+      if (this.isOn) {
+        desk?.setBed(this.toContextTime(from), BED, seconds);
+      }
+    });
   }
 
   /** Sounds planned ahead leave early enough to be heard on time, even over Bluetooth. */
@@ -161,7 +181,7 @@ export abstract class SoundPlayer {
     };
     this.playing.add(handle);
     void this.wake().then(desk => {
-      if (isGone || !this.isOn) {
+      if (!desk || isGone || !this.isOn) {
         return;
       }
       started = desk.play(sound, this.toContextTime(at));
@@ -199,8 +219,7 @@ export abstract class SoundPlayer {
 
   /** The mix once more, as a file: from a moment on the clock, so many seconds. */
   async record(from: number, seconds: number): Promise<string> {
-    this.load();
-    await this.ready;
+    await this.load();
     return record(this.log, this.bank, from, seconds);
   }
 }

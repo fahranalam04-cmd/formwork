@@ -62,13 +62,22 @@
   padding: 0.15em 0;
   margin-top: -0.15em;
   --lit: calc(var(--got) * 2);
+  color: #16191d;
+}
+
+/* the same letters once more, and only as far as they are lit */
+.word b::after {
+  content: attr(data-lit);
+  position: absolute;
+  inset: 0;
+  padding: inherit;
   color: transparent;
   -webkit-background-clip: text;
   background-clip: text;
   background-image: linear-gradient(
     90deg,
     #cfd6de calc(var(--lit) * 130% - 30%),
-    #16191d calc(var(--lit) * 130%)
+    transparent calc(var(--lit) * 130%)
   );
 }
 
@@ -86,7 +95,7 @@
 }
 
 /* a phone */
-@media (max-width: 759px) {
+@media (max-width: 559px), (max-width: 759px) and (min-height: 500px) {
   .word {
     --size: calc((100cqw - 36px) / 3.325);
     --middle: 9.5cqh;

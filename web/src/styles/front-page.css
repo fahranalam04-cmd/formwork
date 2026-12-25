@@ -158,7 +158,7 @@
 }
 
 /* a phone */
-@media (max-width: 759px) {
+@media (max-width: 559px), (max-width: 759px) and (min-height: 500px) {
   .foot {
     flex-direction: row;
     align-items: center;

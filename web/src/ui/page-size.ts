@@ -1,8 +1,11 @@
 import type { App } from '../app';
 import { find } from './dom';
 
-/** Narrower than this the words go under him instead of beside him. */
-const PHONE = 760;
+// The styles ask the same two questions, in the same words.
+/** Too narrow for words beside him, so they go under him. A phone on its side is wide enough again. */
+const PHONE = matchMedia('(max-width: 559px), (max-width: 759px) and (min-height: 500px)');
+/** Too little room for both lists: one shows at a time and scrolls, and the names are a sheet from below. */
+export const SMALL = matchMedia('(max-width: 759px), (max-height: 499px)');
 const SMALL_SCREEN = 1100;
 /** More pixels than this for one on the page cost much and are hardly seen. */
 const SHARPEST = 1.5;
@@ -12,9 +15,9 @@ export function fitPage(app: App): void {
   const { root, state, studio, camera, sheet, wayIn, label, framing } = app;
   const width = root.clientWidth;
   const height = root.clientHeight;
-  const phone = width < PHONE;
+  const phone = PHONE.matches;
   state.phone = phone;
-  if (!phone) {
+  if (!SMALL.matches) {
     sheet.show(false, true);
   }
   state.focus = phone ? [0, 0.17] : [width < SMALL_SCREEN ? -0.2 : -0.17, 0];
