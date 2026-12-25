@@ -1,0 +1,9 @@
+# the same line endings on every computer
+* text=auto eol=lf
+*.bin binary
+*.flac binary
+*.npz binary
+*.woff2 binary
+# GitHub's language bar shows the finished page, not the first version and its workshop
+prototypes/** linguist-vendored
+web/public/** linguist-generated

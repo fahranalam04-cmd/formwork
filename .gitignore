@@ -1,0 +1,94 @@
+# environments and caches
+.venv/
+__pycache__/
+node_modules/
+.next/
+out/
+# downloaded models, rigs and clips: fetched by script, never committed
+body/assets/
+ml/tracker/vendor/
+ml/tracker/models/
+ml/tracker/clips/
+ml/tracker/out/
+*.onnx
+*.pt
+*.pth
+# personal footage never goes in Git
+private/
+# project-local Python
+.tools/
+prototypes/storyboard/render/data/
+prototypes/storyboard/render/shots/
+prototypes/explorer/check/pics/
+docs/research/sites/*.jpg
+prototypes/studio/check/pics/
+prototypes/studio/check/clips/
+# the packed site: made by prototypes/studio/pack.mjs
+dist/
+# large or left behind: films made for looking at, raw recordings, the dropped form checker's results
+docs/directions/*.mp4
+docs/directions/*.m4a
+docs/show/*.mp4
+body/*.zip
+prototypes/studio/sound/raw/*
+!prototypes/studio/sound/raw/SOURCES.md
+reports/
+ml/
+
+# Kept on my computer, not in the repository.
+# Working notes: raw logs, drafts, reviews
+docs/decisions.md
+docs/technologies.md
+docs/plan.md
+docs/assumptions.md
+docs/access-requests.md
+docs/gemini-prompts.md
+docs/references.md
+docs/reviews/
+docs/archive/
+docs/directions/*
+!docs/directions/chest-fly-before-after.jpg
+docs/research/sites/
+docs/research/anime-figure.md
+docs/research/frontend-design.md
+docs/research/high-end-sites.md
+docs/research/names.md
+docs/research/pose-and-form.md
+docs/research/prior-art.md
+docs/research/stack-and-hosting.md
+docs/research/tracker-fine-tuning.md
+# Earlier figures that were dropped
+body/figure.py
+body/sculpt.py
+body/tweak.py
+body/inspect_rig.py
+body/figure/try.py
+body/candidates/
+body/character/*
+!body/character/skeleton.py
+!body/character/moves.py
+# Earlier pages; the finished one still uses their list of workouts and their small web server
+prototypes/explorer/*
+!prototypes/explorer/content.json
+!prototypes/explorer/serve.mjs
+prototypes/storyboard/*
+!prototypes/storyboard/render/
+prototypes/storyboard/render/*
+!prototypes/storyboard/render/package.json
+!prototypes/storyboard/render/package-lock.json
+!prototypes/storyboard/render/equipment.js
+prototypes/studio/frames/
+prototypes/studio/fonts/try/
+# Sounds that were tried and not chosen
+prototypes/studio/sound/options/
+prototypes/studio/sound/before/
+prototypes/studio/sound/dark/
+prototypes/studio/sound/stone/
+prototypes/studio/sound/metal/
+tools/
+# One-off tools that need the files above
+prototypes/studio/check/options.mjs
+prototypes/studio/check/mix.mjs
+prototypes/studio/check/story.mjs
+prototypes/studio/check/j*.json
+body/check/*.jpg
