@@ -454,6 +454,8 @@ const cues = async () => {
       `a press is ${(c.on[0] - t.on[0]).toFixed(1)} dB stronger than pointing, ${(c.on[2] - t.on[2]).toFixed(1)} dB on a phone`,
     );
   }
+  // only the first version of the page can still play the earlier sets
+  if (process.env.PAGE) return;
   const o = await open('?intro=off&sound=before');
   test(
     await o.evaluate(() => !!studio.sound.bank.hit_string && !studio.sound.bank.racket_1),

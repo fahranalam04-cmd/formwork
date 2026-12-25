@@ -11,16 +11,17 @@ framework and no server of its own.
 
 You need Node.js 22.18 or newer. All commands run in this folder.
 
-| Command             | What it does                                                                                     |
-| ------------------- | ------------------------------------------------------------------------------------------------ |
-| `npm install`       | fetches the tools, once                                                                          |
-| `npm run data`      | packs the figure, the movements, the sounds and the words into `public/`; only when those change |
-| `npm run dev`       | serves the page on your own computer and reloads it when you save a file                         |
-| `npm run build`     | makes the finished site in `dist/`                                                               |
-| `npm run preview`   | serves `dist/`, to look at the finished site                                                     |
-| `npm run typecheck` | checks the types                                                                                 |
-| `npm run lint`      | checks for usual mistakes and for the layout of the code (`npm run format` fixes the layout)     |
-| `npm test`          | tests the sums: the camera, easing, the timing of a movement, addresses                          |
+| Command                | What it does                                                                                     |
+| ---------------------- | ------------------------------------------------------------------------------------------------ |
+| `npm install`          | fetches the tools, once                                                                          |
+| `npm run data`         | packs the figure, the movements, the sounds and the words into `public/`; only when those change |
+| `npm run dev`          | serves the page on your own computer and reloads it when you save a file                         |
+| `npm run build`        | makes the finished site in `dist/`                                                               |
+| `npm run preview`      | serves `dist/`, to look at the finished site                                                     |
+| `npm run typecheck`    | checks the types                                                                                 |
+| `npm run lint`         | checks for usual mistakes and for the layout of the code (`npm run format` fixes the layout)     |
+| `npm test`             | tests the sums: the camera, easing, the timing of a movement, addresses                          |
+| `npm run test:browser` | uses the finished site in Chrome (build it first)                                                |
 
 `dist/` can be put in any folder of any web server. Two things are optional:
 
@@ -106,8 +107,13 @@ row of poses. The graphics card blends between four of them, so he moves smoothl
 
 ## The browser checks
 
-The tests here only cover sums. Whether the page works is checked in a real browser by the scripts in
-`../prototypes/studio/check`. Build the site first, then tell a check where it is:
+`npm test` only covers sums. `npm run test:browser` opens the finished site in Chrome with
+[Playwright](https://playwright.dev) and does what a visitor does: come in, open a muscle, watch a lift, go back. It also
+cuts the connection, takes the 3D away, and looks on seven screen sizes whether every button can be reached. Both run on
+GitHub for every change.
+
+How it looks, moves and sounds is measured by the scripts in `../prototypes/studio/check`. They need Windows, Chrome and
+a graphics card, so they run on my computer. Build the site first, then tell a check where it is:
 
 ```powershell
 $env:PAGE = 'web/dist'; node ../prototypes/studio/check/paths.mjs

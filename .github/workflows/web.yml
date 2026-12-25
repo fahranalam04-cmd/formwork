@@ -1,4 +1,5 @@
-# Runs by itself on GitHub for every change: are the types right, is the layout right, do the tests pass, does it build?
+# Runs by itself on GitHub for every change: are the types right, is the layout right, do the tests pass, does it build,
+# and does the finished page work in a real Chrome?
 name: web
 on:
   push:
@@ -8,7 +9,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     defaults:
       run:
         working-directory: web
@@ -24,3 +25,5 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+      # Chrome is already on GitHub's machines
+      - run: npm run test:browser

@@ -18,6 +18,9 @@ I directed this project: what it is, how it looks and sounds, what was wrong wit
 enough. AI agents wrote the code. [docs/design-decisions.md](docs/design-decisions.md) has the choices that shaped it and
 what each one fixed.
 
+It took five days, from 21 to 25 December 2026. I put it into Git on the fourth evening, so the history begins with a
+finished page and shows only the polishing after it.
+
 ## How it is made
 
 **The page** (`web/`) is TypeScript and [three.js](https://threejs.org), packed by [Vite](https://vite.dev). There is no
@@ -68,14 +71,17 @@ npm run dev
 ## How it is tested
 
 - **The sums:** `npm test` in `web/`: how the camera slows down, the timing of a movement, addresses.
+- **A visit:** `npm run test:browser` in `web/`: [Playwright](https://playwright.dev) opens the finished site in Chrome,
+  plays a lift and goes back, cuts the connection, takes the 3D away, and looks on seven screen sizes whether every button
+  can be reached.
 - **The page:** scripts open a real Chrome, press the buttons and measure: does every lift start and end cleanly, does
   any word sit on another, does the camera jump, is every sound on its moment (`prototypes/studio/check/`).
 - **The body:** does a foot sink into the floor, does a muscle fold or swell, does the racket pass through him
   (`body/check/`).
 
-Every mistake found by looking became one of these checks. The first kind also runs on GitHub for every change. The
-other two run on my computer (`node check.mjs`), because they need Chrome and the raw recordings, which are not in this
-repository.
+Every mistake found by looking became one of these checks. The first two kinds also run on GitHub for every change.
+The other two run on my computer (`node check.mjs`), because they need a graphics card and the raw recordings, which are
+not in this repository.
 
 ## Honest limits
 
